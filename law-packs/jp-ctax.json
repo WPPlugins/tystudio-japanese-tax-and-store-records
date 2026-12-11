@@ -1,0 +1,30 @@
+{
+  "pack_id": "jp-ctax",
+  "version": "2026.12.0",
+  "status": "bill",
+  "timezone": "Asia/Tokyo",
+  "fetched_at": "2026-12-02",
+  "base_rates": {"standard": 10, "reduced_food": 8, "newspaper": 8},
+  "base_qa_refs": {"standard": "問1-2", "reduced_food": "問1-1", "newspaper": "問1-1注"},
+  "periods": [
+    {"category": "reduced_food", "rate": 1, "from": "2027-04-01T00:00:00", "to": "2029-04-01T00:00:00", "qa_ref": "問1-1", "after": {"rate": 8, "unconfirmed": true}}
+  ],
+  "transitional": [
+    {"code": "mail_order", "category": "reduced_food", "period_from": "2027-04-01T00:00:00", "terms_before": "2027-01-01T00:00:00", "applied_before": "2027-04-01T00:00:00", "rate": 8, "qa_ref": "問1-6"},
+    {"code": "subscription", "category": "reduced_food", "period_from": "2027-04-01T00:00:00", "contract_before": "2027-01-01T00:00:00", "paid_before": "2027-04-01T00:00:00", "rate": 8, "qa_ref": "問1-6"},
+    {"code": "early_hour", "category": "reduced_food", "period_from": "2027-04-01T00:00:00", "until": "2027-04-01T01:00:00", "rate": 8, "qa_ref": "問1-3"},
+    {"code": "cash_basis", "category": "reduced_food", "period_from": "2027-04-01T00:00:00", "rate": 8, "qa_ref": "問1-6"}
+  ],
+  "returns": {"use_original_rate": true, "qa_ref": "問1-5"},
+  "display_special": [
+    {"from": "2027-02-01T00:00:00", "to": "2027-04-01T00:00:00", "extra_rate": 1, "qa_ref": "問3-9"},
+    {"from": "2027-04-01T00:00:00", "to": "2027-06-01T00:00:00", "extra_rate": 8, "qa_ref": "問3-9"},
+    {"from": "2029-02-01T00:00:00", "to": "2029-04-01T00:00:00", "extra_rate": 8, "qa_ref": "問3-9"},
+    {"from": "2029-04-01T00:00:00", "to": "2029-06-01T00:00:00", "extra_rate": 1, "qa_ref": "問3-9"}
+  ],
+  "sources": [{
+    "title": "国税庁 飲食料品に係る２年間の消費税率引下げに関するＱ＆Ａ（令和8年9月）",
+    "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+    "qa_refs": ["問1-1", "問1-1注", "問1-2", "問1-3", "問1-5", "問1-6", "問3-9"]
+  }]
+}

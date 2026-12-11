@@ -1,0 +1,3441 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tystudio-japanese-tax-and-store-records 1.0.0\n"
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "TYStudio Japanese Tax and Store Records"
+msgstr "TY 消費税ナビ"
+
+#: src/Admin/RulesPage.php
+msgid "TYStudio Japanese Tax"
+msgstr "TY 消費税ナビ"
+
+#: src/Admin/LawPackNotice.php
+msgid "The bundled tax rules could not be loaded. On the Plugins screen, delete this plugin and install it again from WordPress.org. Deleting the plugin does not remove your shop records."
+msgstr "同梱の法令パックを読み込めませんでした。「プラグイン」画面で TY 消費税ナビを削除し、WordPress.org からもう一度インストールしてください。削除しても店舗の記録は消えません。"
+
+msgid "You cannot view these tax rules."
+msgstr "この法令パックを表示する権限がありません。"
+
+msgid "Bill under consideration"
+msgstr "法案段階"
+
+msgid "Enacted"
+msgstr "成立"
+
+msgid "In force"
+msgstr "施行済み"
+
+msgid "Bundled tax rules"
+msgstr "同梱の法令パック"
+
+msgid "Legal status"
+msgstr "法令の状態"
+
+msgid "Rule version"
+msgstr "法令パックの版"
+
+msgid "Source checked on"
+msgstr "資料の確認日"
+
+msgid "Official sources"
+msgstr "根拠資料"
+
+msgid "This plugin does not replace tax advice. Consult a tax professional about individual transactions."
+msgstr "本プラグインは税務の助言に代わるものではありません。個別の取引については税理士にご相談ください。"
+
+msgid "A scheduled job of this plugin is at least five minutes late. Check that WordPress cron or the WooCommerce action queue is running. On a site with few visits, automatic runs can be delayed. If this continues, ask your hosting company to run wp-cron.php regularly with a server cron job."
+msgstr "本プラグインの定期処理が5分以上遅れています。WordPress の自動実行 (cron) または WooCommerce の予約済みアクションが動いているか確認してください。アクセスの少ないサイトでは、自動実行が遅れることがあります。遅れが続く場合は、サーバーの cron で wp-cron.php を定期的に実行するよう、サーバー会社にご相談ください。"
+
+msgid "Every five minutes (tax plugin)"
+msgstr "5分ごと (TY 消費税ナビ)"
+
+msgid "The tax plugin could not read the job queue. Check the database connection and plugin table permissions."
+msgstr "本プラグインの処理待ちの一覧を読み取れませんでした。データベースの接続と、プラグイン用テーブルのアクセス権を確認してください。"
+
+msgid "WooCommerce product lookup"
+msgstr "WooCommerce の商品の確認"
+
+msgid "Product or variation SKU"
+msgstr "商品またはバリエーションの SKU"
+
+msgid "Look up product"
+msgstr "商品を検索"
+
+msgid "Enter an SKU of up to 100 characters."
+msgstr "SKU を100文字以内で入力してください。"
+
+msgid "No product was found for this SKU."
+msgstr "この SKU に一致する商品は見つかりませんでした。"
+
+msgid "Product"
+msgstr "商品名"
+
+msgid "Not set"
+msgstr "未設定"
+
+msgid "Stored price"
+msgstr "商品に登録されている価格"
+
+msgid "Regular price"
+msgstr "標準価格"
+
+msgid "Sale price"
+msgstr "セール価格"
+
+msgid "Proposed regular price (JPY)"
+msgstr "変更後の標準価格 (円)"
+
+msgid "Preview regular price"
+msgstr "標準価格の変更をプレビュー"
+
+msgid "The preview leaves the stored prices unchanged."
+msgstr "プレビューでは、商品に登録されている価格は変わりません。"
+
+msgid "Eligible for this regular price change."
+msgstr "この商品は標準価格を変更できます。"
+
+msgid "The regular price is already this amount."
+msgstr "現在の標準価格と同じ金額です。"
+
+msgid "Review required: this price would remove the existing sale. This product is excluded."
+msgstr "要確認: この標準価格にするとセールが解除されるため、この商品は対象から外します。"
+
+msgid "Enter a non-negative whole yen amount within the WooCommerce price range."
+msgstr "WooCommerce で扱える範囲の金額を、0円以上の整数で入力してください。"
+
+msgid "This preview requires JPY as the shop currency."
+msgstr "この価格プレビューは、店舗の通貨が日本円の場合に使えます。"
+
+msgid "Review required: a stored price is missing or cannot be represented in whole yen."
+msgstr "要確認: 商品に登録されている価格が未設定か、1円単位の整数で表せません。"
+
+msgid "Review this product type in its own price settings."
+msgstr "この商品タイプの価格は、商品の編集画面の価格設定で確認してください。"
+
+msgid "Tax simulation"
+msgstr "税率の試算"
+
+msgid "Simulate an ordinary sale using the selected category and supply time."
+msgstr "選んだ消費税区分と引渡日時で、通常の販売の明細1件分を試算します。"
+
+msgid "Bill preview only. This calculation does not change orders, product prices or documents."
+msgstr "法案段階の内容による試算です。この計算で注文、商品価格、帳票は変わりません。"
+
+msgid "Supply date and time (Japan)"
+msgstr "引渡日時 (日本時間)"
+
+msgid "Tax category"
+msgstr "消費税区分"
+
+msgid "Standard rate"
+msgstr "標準税率"
+
+msgid "Reduced-rate food"
+msgstr "軽減税率対象の飲食料品"
+
+msgid "Newspaper"
+msgstr "新聞"
+
+msgid "Exempt"
+msgstr "免税"
+
+msgid "Nontaxable"
+msgstr "非課税"
+
+msgid "Outside the scope of tax"
+msgstr "不課税"
+
+msgid "Net price (JPY)"
+msgstr "税抜価格 (円)"
+
+msgid "Rounding for this sample"
+msgstr "試算時の端数処理"
+
+msgid "Round down"
+msgstr "切り捨て"
+
+msgid "Round to nearest"
+msgstr "四捨五入"
+
+msgid "Round up"
+msgstr "切り上げ"
+
+msgid "Calculate sample"
+msgstr "試算"
+
+msgid "Enter a valid Japanese date, category, rounding method and non-negative whole-yen amount."
+msgstr "日本時間の日時、消費税区分、端数処理、0円以上の整数の金額を入力してください。"
+
+msgid "The sample total exceeds the supported yen range."
+msgstr "税込合計が、扱える金額の上限を超えています。"
+
+msgid "Sample result"
+msgstr "試算結果"
+
+msgid "Rate"
+msgstr "税率"
+
+msgid "No numeric rate"
+msgstr "税率なし"
+
+msgid "Tax (JPY)"
+msgstr "消費税額等 (円)"
+
+msgid "Source reference"
+msgstr "根拠 (問番号)"
+
+msgid "This result requires confirmation."
+msgstr "この結果は確認が必要です。"
+
+msgid "The order line changed after the form was opened. Reopen it and confirm the current details."
+msgstr "この画面を開いた後に注文明細が変わりました。注文を開き直して、現在の内容を確認してください。"
+
+msgid "Review required: recorded entries exceed or cannot be compared with the current order line."
+msgstr "要確認: 記録済みの数量・金額が現在の注文明細を超えているか、比較できません。"
+
+msgid "Deliveries and receipts"
+msgstr "引渡し・領収記録"
+
+msgid "You cannot edit this order."
+msgstr "この注文を編集する権限がありません。"
+
+msgid "The form expired. Reopen the order and try again."
+msgstr "入力画面の有効期限が切れました。注文を開き直して、もう一度入力してください。"
+
+msgid "Enter an actual date up to today in Japan."
+msgstr "日本時間で、今日以前の正しい日付を入力してください。"
+
+msgid "Enter a positive whole number and submit the original form."
+msgstr "1以上の整数を入力し、注文の入力画面から送信してください。"
+
+msgid "The entry exceeds the remaining quantity or amount. Refresh the order and check its history."
+msgstr "残りの数量または金額を超えています。注文画面を再読み込みして、履歴を確認してください。"
+
+msgid "This order line is unavailable."
+msgstr "この注文明細を確認できません。"
+
+msgid "Receipts require a JPY order with a whole-yen line total including tax."
+msgstr "領収を記録できるのは、注文の通貨が日本円で、明細の税込金額が1円単位の場合だけです。"
+
+msgid "Delivery entry requires a whole-number ordered quantity."
+msgstr "引渡しを記録できるのは、明細の注文数量が整数の場合だけです。"
+
+msgid "The record changed. Refresh the order and check its history before submitting again."
+msgstr "記録が更新されています。注文画面を再読み込みし、履歴を確認してから入力し直してください。"
+
+msgid "Submit the order form to record an entry."
+msgstr "注文の入力画面から記録を送信してください。"
+
+msgid "The records could not be accessed. Check the database and the order history before retrying."
+msgstr "記録を読み書きできませんでした。データベースの状態と注文の履歴を確認してから、もう一度お試しください。"
+
+msgid "Open an order from the WooCommerce order list, then choose the Deliveries and receipts button in the General column of the order screen."
+msgstr "WooCommerce の注文一覧から注文を開き、注文画面の「一般」欄にある「引渡し・領収記録」ボタンを押してください。"
+
+msgid "Back to order"
+msgstr "注文に戻る"
+
+msgid "Record each delivery or receipt separately using its date in Japan. Entries are permanent and do not change the order total."
+msgstr "引渡しや領収があるたびに、日本の日付で1件ずつ記録してください。記録はあとから削除できません。記録しても注文の合計金額は変わりません。"
+
+msgid "Remaining delivery quantity"
+msgstr "未記録の引渡数量"
+
+msgid "Receipt date (Japan)"
+msgstr "領収日 (日本時間)"
+
+msgid "Delivery date (Japan)"
+msgstr "引渡日 (日本時間)"
+
+msgid "Amount received (JPY)"
+msgstr "領収額 (円)"
+
+msgid "Quantity delivered"
+msgstr "引渡数量"
+
+msgid "Confirm receipt"
+msgstr "領収を確定"
+
+msgid "Confirm delivery"
+msgstr "引渡しを確定"
+
+msgid "Recorded entries"
+msgstr "記録履歴"
+
+msgid "Order line"
+msgstr "注文明細"
+
+msgid "Event"
+msgstr "種別"
+
+msgid "Date in Japan"
+msgstr "日付 (日本時間)"
+
+msgid "Recorded by"
+msgstr "記録者"
+
+msgid "Recorded at (Japan time)"
+msgstr "記録日時 (日本時間)"
+
+msgid "Open the WooCommerce order list"
+msgstr "WooCommerce の注文一覧を開く"
+
+msgid "Receipt"
+msgstr "領収書"
+
+msgctxt "fulfillment event"
+msgid "Receipt"
+msgstr "領収"
+
+msgid "Delivery"
+msgstr "引渡し"
+
+msgid "Older entries"
+msgstr "以前の記録"
+
+msgid "Classification at checkout"
+msgstr "購入時の消費税区分"
+
+msgid "Not recorded"
+msgstr "記録なし"
+
+msgid "Ordinary sale"
+msgstr "通常の販売"
+
+msgid "Mail order"
+msgstr "通信販売"
+
+msgid "Subscription"
+msgstr "定期購入"
+
+msgid "Transaction type"
+msgstr "取引の種類"
+
+msgid "Review required: changing the regular price would replace a separately set selling price. This product is excluded."
+msgstr "要確認: 標準価格を変えると、個別に設定された販売価格が上書きされるため、この商品は対象から外します。"
+
+msgid "Selling price after the change"
+msgstr "変更後の販売価格"
+
+msgid "Preview a page at a future date"
+msgstr "指定日時のページプレビュー"
+
+msgid "Preview saved text and tax-inclusive price blocks or shortcodes on a post or page. Links, checkout, and other plugins are disabled in this copy."
+msgstr "投稿・固定ページに保存された本文と、「税込価格」ブロックや価格のショートコードを、指定した日時の表示で確認できます。このプレビューでは、リンク、購入手続き、ほかのプラグインは動作しません。"
+
+msgid "The ID appears in the address bar when you edit the post or page (post=123)."
+msgstr "ID は、投稿または固定ページの編集画面を開いたときに、アドレス欄 (post=123) で確認できます。"
+
+msgid "Post or page ID"
+msgstr "投稿・固定ページの ID"
+
+msgid "Preview date and time (Japan)"
+msgstr "プレビュー日時 (日本時間)"
+
+msgid "Preview page"
+msgstr "ページをプレビュー"
+
+msgid "Reopen this screen and try again."
+msgstr "この画面を開き直して、もう一度お試しください。"
+
+msgid "Enter the ID of a readable post or page."
+msgstr "表示できる投稿または固定ページの ID を入力してください。"
+
+msgid "Enter a valid date and time in Japan."
+msgstr "有効な日時を日本時間で入力してください。"
+
+msgid "Private preview"
+msgstr "非公開のプレビュー"
+
+msgid "The requested store resource is unavailable."
+msgstr "対象の店舗データを表示できません。"
+
+msgid "Check the request fields."
+msgstr "入力した項目を確認してください。"
+
+msgid "This name already has different filters. Choose another name."
+msgstr "この名前には、別の絞り込み条件が保存されています。別の名前を入力してください。"
+
+msgid "Saved filters"
+msgstr "保存した絞り込み条件"
+
+msgid "Load filters"
+msgstr "条件を読み込む"
+
+msgid "Filter name"
+msgstr "条件の名前"
+
+msgid "Save these filters"
+msgstr "この条件を保存"
+
+msgid "Automatic restore time in Japan (optional)"
+msgstr "自動で復元する日時 (日本時間、任意)"
+
+msgid "Automatic restore time (Japan)"
+msgstr "自動で復元する日時 (日本時間)"
+
+msgid "Scheduled start (Japan)"
+msgstr "開始日時 (日本時間)"
+
+msgid "Skipped because the restore time has passed"
+msgstr "復元の予定日時を過ぎたため除外"
+
+msgid "Items requiring review: %d"
+msgstr "要確認: %d件"
+
+msgid "Catalog filters"
+msgstr "商品の絞り込み条件"
+
+msgid "Product category slug"
+msgstr "商品カテゴリーのスラッグ"
+
+msgid "Product tag slug"
+msgstr "商品タグのスラッグ"
+
+msgid "Minimum regular price (JPY)"
+msgstr "標準価格の下限 (円)"
+
+msgid "Maximum regular price (JPY)"
+msgstr "標準価格の上限 (円)"
+
+msgid "Any"
+msgstr "指定しない"
+
+msgid "Product type"
+msgstr "商品タイプ"
+
+msgid "Variation"
+msgstr "バリエーション"
+
+msgid "Stock status"
+msgstr "在庫状況"
+
+msgid "Include all editable products when no filters or IDs are entered"
+msgstr "ID も条件も入力していない場合は、編集できるすべての商品を対象にする"
+
+msgid "%1$d of %2$d products are eligible."
+msgstr "全%2$d件のうち、変更対象は%1$d件です。"
+
+msgid "Preview page number"
+msgstr "プレビューのページ番号"
+
+msgid "Show page"
+msgstr "表示"
+
+msgid "Download full preview (CSV)"
+msgstr "全件のプレビューを CSV でダウンロード"
+
+msgid "Price calculation"
+msgstr "計算方法"
+
+msgid "Set amount (JPY)"
+msgstr "標準価格を指定 (円)"
+
+msgid "Add or subtract yen"
+msgstr "指定額を足す・引く (円)"
+
+msgid "Percentage change"
+msgstr "指定した割合で増減 (%)"
+
+msgid "Formula"
+msgstr "計算式"
+
+msgid "Amount or formula"
+msgstr "金額・割合・計算式"
+
+msgid "Example: -10 for a 10 percent discount, or round(price * 0.9) for a formula."
+msgstr "10% 引きなら「指定した割合で増減」で「-10」と入力します。計算式では round(price * 0.9) のように書けます。"
+
+msgid "Rounding"
+msgstr "端数処理"
+
+msgid "Rounding unit (JPY)"
+msgstr "丸める単位 (円)"
+
+msgid "Review the formula and the supported price range."
+msgstr "計算式と、計算後の金額が扱える範囲内かを確認してください。"
+
+msgid "%s yen"
+msgstr "%s円"
+
+msgid "After"
+msgstr "変更後"
+
+msgid "After change"
+msgstr "変更後の値"
+
+msgid "Before"
+msgstr "変更前"
+
+msgid "Cancelled"
+msgstr "取り消し済み"
+
+msgid "Product changes need the standard WordPress database connection and InnoDB tables, and cannot run with an external object cache. You can still preview."
+msgstr "このサイトの環境では、プレビューだけ使えます。商品を変更するには、WordPress 標準のデータベース接続と InnoDB のテーブルが必要です。外部のオブジェクトキャッシュ (Redis など) を使っている場合も、変更できません。"
+
+msgid "Check the catalog before retrying"
+msgstr "もう一度実行する前に、商品を確認してください"
+
+msgid "Check the product IDs and the proposed value."
+msgstr "商品 ID と変更内容を確認してください。"
+
+msgid "Enter a filter name in up to 60 characters. It cannot contain < or a percent sign (%) directly followed by two characters from 0-9 and A-F, such as EC."
+msgstr "条件の名前は60文字以内で入力してください。「<」と、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。"
+
+msgid "Enter the amount, percentage or formula without < and without a percent sign (%). Enter a percentage as a number only, for example -10."
+msgstr "金額・割合・計算式には「<」と「%」を使えません。割合は -10のように数字だけで入力してください。"
+
+msgid "Enter the product category or tag slug exactly as stored, or choose it from the suggestions of the field. A category or tag name cannot be used here."
+msgstr "商品カテゴリーと商品タグは、保存されているスラッグをそのまま入力するか、欄の候補から選んでください。カテゴリー名やタグ名では指定できません。"
+
+msgid "Choose one change"
+msgstr "変更する項目を1つ選んでください"
+
+msgid "Completed"
+msgstr "完了"
+
+msgid "Confirm changes (%d)"
+msgstr "%d件の変更を確定"
+
+msgid "Confirm restoration (%d)"
+msgstr "%d件の復元を確定"
+
+msgid "Enter a future date and time in Japan."
+msgstr "日本時間で、今より後の日時を入力してください。"
+
+msgid "Finished with errors"
+msgstr "完了 (要確認の項目あり)"
+
+msgid "Job details"
+msgstr "作業の内訳"
+
+msgid "No product jobs yet."
+msgstr "商品変更の履歴はまだありません。"
+
+msgid "Preview changes"
+msgstr "変更内容をプレビュー"
+
+msgid "Processing"
+msgstr "実行中"
+
+msgid "Product changes and history"
+msgstr "商品の一括変更と履歴"
+
+msgid "Product or variation IDs"
+msgstr "商品またはバリエーションの ID"
+
+msgid "Products edited since this change are skipped during restoration."
+msgstr "変更後に別の値へ編集された商品は、復元しません。"
+
+msgid "Queued"
+msgstr "実行待ち"
+
+msgid "Ready to change"
+msgstr "変更対象"
+
+msgid "Recent jobs"
+msgstr "作業履歴"
+
+msgid "Restore preview"
+msgstr "復元内容のプレビュー"
+
+msgid "Restore to"
+msgstr "復元する値"
+
+msgid "Schedule in Japan time (leave blank to queue immediately)"
+msgstr "実行する日時 (日本時間。空欄ならすぐに実行)"
+
+msgid "Separate IDs with commas or spaces."
+msgstr "複数の ID はカンマか空白で区切ってください。"
+
+msgid "Skipped because the product changed"
+msgstr "商品が編集されたため除外"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "The operation could not be completed. Check the job history before retrying."
+msgstr "作業を完了できませんでした。もう一度実行する前に、作業履歴を確認してください。"
+
+msgid "The selection or product data changed. Preview again before confirming."
+msgstr "対象の商品か商品データが変わりました。もう一度プレビューで内容を確認してください。"
+
+msgid "This job has no accessible changes to restore."
+msgstr "この作業に復元できる変更はありません。"
+
+msgid "Unavailable or excluded"
+msgstr "対象外・変更不可"
+
+msgid "Unchanged"
+msgstr "変更なし"
+
+msgid "Tax change rehearsal"
+msgstr "施行日リハーサル"
+
+msgid "The rehearsal is unavailable because the rule pack could not be loaded."
+msgstr "法令パックを読み込めないため、リハーサルを実行できません。"
+
+msgid "There are no reviewed rehearsal cases for this version and legal status."
+msgstr "この版と法令の状態で確認済みの取引例はありません。"
+
+msgid "These samples use Japan time. Compare the expected rate and source with the calculation for each sample."
+msgstr "日時は日本時間です。取引例ごとに、想定した税率・根拠と試算結果を比べられます。"
+
+msgid "The mail-order and subscription terms in these samples do not assume the proposed rate. The subscription sample covers the prepaid portion with no change to the contract."
+msgstr "通信販売と定期購入の例では、販売条件や契約は新しい税率を前提にしていません。定期購入の例は、契約を変えずに前払いされた部分を対象にしています。"
+
+msgid "Food supplied on March 31, 2027 at 23:59:59"
+msgstr "2027年3月31日23時59分59秒に引き渡す飲食料品"
+
+msgid "Food supplied on April 1, 2027 at 00:00:00"
+msgstr "2027年4月1日0時ちょうどに引き渡す飲食料品"
+
+msgid "Food sold at 00:30 on April 1 and regularly booked to the previous day"
+msgstr "4月1日0時30分に販売し、従来どおり前日の売上として計上する飲食料品"
+
+msgid "Mail order: terms published December 31, 2026, order received March 31, delivery April 1"
+msgstr "通信販売: 2026年12月31日に条件を提示、翌年3月31日に申込み、4月1日に引渡し"
+
+msgid "Mail order: terms published January 1, 2027, order received March 31, delivery April 1"
+msgstr "通信販売: 2027年1月1日に条件を提示、3月31日に申込み、4月1日に引渡し"
+
+msgid "Subscription: contract on December 31, 2026, payment on March 31, delivery April 1"
+msgstr "定期購入: 2026年12月31日に契約、翌年3月31日に代金を領収、4月1日に引渡し"
+
+msgid "Return after April 1 of food sold on March 31, 2027"
+msgstr "2027年3月31日に販売した飲食料品の、4月1日以後の返品"
+
+msgid "Food supplied on April 1, 2029 at 00:00:00"
+msgstr "2029年4月1日0時ちょうどに引き渡す飲食料品"
+
+msgid "Standard-rate goods supplied on April 1, 2027"
+msgstr "2027年4月1日に引き渡す標準税率の商品"
+
+msgid "Qualifying newspaper subscription supplied on April 1, 2027"
+msgstr "2027年4月1日に引き渡す軽減税率対象の定期購読新聞"
+
+msgid "Sample transaction"
+msgstr "取引例"
+
+msgid "Expected"
+msgstr "想定結果"
+
+msgid "Calculated"
+msgstr "試算結果"
+
+msgid "Comparison"
+msgstr "照合結果"
+
+msgid "Match"
+msgstr "一致"
+
+msgid "Mismatch"
+msgstr "不一致"
+
+msgid "Provisional"
+msgstr "暫定"
+
+msgid "Tax-inclusive price"
+msgstr "税込価格"
+
+msgid "Price display"
+msgstr "価格の表示方法"
+
+msgid "Single price"
+msgstr "1つの価格を表示"
+
+msgid "Eat-in and takeaway"
+msgstr "店内飲食と持ち帰りの価格を並べて表示"
+
+msgid "Choose a category"
+msgstr "消費税区分を選択"
+
+msgid "Price rounding"
+msgstr "価格の端数処理"
+
+msgid "Changing labels immediately is difficult. Also show the comparison price during an eligible special display period."
+msgstr "値札をすぐに変えることが難しいため、特例の対象期間中は比較用の税込価格も並べて表示する"
+
+msgid "The current rules are a bill. Visitors will see a price availability notice."
+msgstr "同梱の法令パックは法案段階です。公開ページでは、価格の代わりに、「販売価格は当店にお問い合わせください。」と表示します。"
+
+msgid "Eat-in"
+msgstr "店内飲食"
+
+msgid "Takeaway"
+msgstr "持ち帰り"
+
+msgid "Comparison price under the special display rules. The current selling price is shown above."
+msgstr "総額表示の特例による比較用の価格です。現在の販売価格は上の税込価格です。"
+
+msgid "%1$s yen (tax included at %2$d%%)"
+msgstr "%1$s円 (税込・税率%2$d%%)"
+
+msgid "Please check the selling price with the store."
+msgstr "販売価格は当店にお問い合わせください。"
+
+msgid "A price display period changes today in Japan. Clear the page cache for pages containing tax-inclusive price blocks and check the displayed amounts."
+msgstr "今日は、日本時間で価格の表示が切り替わる日です。「税込価格」ブロックを置いたページのキャッシュを削除し、表示された金額を確認してください。"
+
+msgid "Tax evidence for this order"
+msgstr "この注文の税率の根拠記録"
+
+msgid "Saved tax allocations"
+msgstr "明細に記録された税率・税額"
+
+msgid "At checkout"
+msgstr "購入時に記録"
+
+msgid "Later order review"
+msgstr "後日の注文確認で記録"
+
+msgid "Some lines have no captured evidence. You can record the order as it appears now, with the current review time."
+msgstr "根拠記録のない明細があります。現在の注文内容を、今回の確認日時で記録できます。"
+
+msgid "Record missing lines now"
+msgstr "未記録の明細を今の内容で記録"
+
+msgid "The order changed. Reopen its tax evidence and review the lines again."
+msgstr "注文の内容が変わりました。注文の根拠記録を開き直し、明細をもう一度確認してください。"
+
+msgid "Order audit"
+msgstr "注文の監査"
+
+msgid "Enter a valid start and end date in Japan time."
+msgstr "開始日と終了日を、日本時間の日付で入力してください。"
+
+msgid "The audit could not be read or saved."
+msgstr "監査の記録を読み込めないか、保存できませんでした。"
+
+msgid "High priority"
+msgstr "重要"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid "Information"
+msgstr "情報"
+
+msgid "Saved amounts, classification, or tax allocations differ from the previous observation. Compare the order with its evidence."
+msgstr "保存されている金額・消費税区分・税額の内訳が、前回の記録と異なります。注文と根拠記録を照合してください。"
+
+msgid "A previously recorded line is missing from the current order. Check the order history."
+msgstr "記録時にあった明細が現在の注文に見当たりません。注文履歴を確認してください。"
+
+msgid "This line has no tax evidence recorded by this plugin. Review the order and the available source records."
+msgstr "この明細には、本プラグインの根拠記録がありません。注文の内容と、手元にある取引の資料を確認してください。"
+
+msgid "The product's tax category was not recorded at checkout. Check the product's tax category for future orders."
+msgstr "購入時に商品の消費税区分が記録されていません。今後の注文のために、商品の消費税区分を確認してください。"
+
+msgid "A tax allocation has no corresponding saved percentage. Check the original invoice and order."
+msgstr "税額の内訳に対応する税率が保存されていません。元の帳票と注文を確認してください。"
+
+msgid "Multiple tax lines refer to the same tax rate ID. Check the saved allocations."
+msgstr "同じ税率 ID を指す税の明細が複数あります。保存されている税額の内訳を確認してください。"
+
+msgid "The subscription contract date or the confirmed payment date is missing. Check the contract and receipts."
+msgstr "定期購入の契約日か、確認済みの入金日の記録がありません。契約の内容と領収の記録を確認してください。"
+
+msgid "The date when the terms were presented or the application was received is missing. Check the mail-order records."
+msgstr "通信販売の条件を提示した日か、申込みを受けた日の記録がありません。通信販売の取引資料を確認してください。"
+
+msgid "A name containing a wine or sake term was recorded as reduced-rate food. Review the merchant classification."
+msgstr "商品名にワインや日本酒を表す語を含む明細が、軽減税率の飲食料品として記録されています。商品の内容と、店舗で設定した消費税区分を確認してください。"
+
+msgid "A scheduled job is at least five minutes late. Check the job history and cron."
+msgstr "予約した作業が5分以上遅れています。作業履歴と自動実行 (cron) を確認してください。"
+
+msgid "WooCommerce is configured to display shop prices excluding tax. Check the visible total price on the storefront."
+msgstr "WooCommerce の税設定「ショップで価格を表示」が「税別」になっています。お客様に表示される総額を、サイトの商品ページで確認してください。"
+
+msgid "The evidence was recorded during a later review. Consult the original transaction records when needed."
+msgstr "この根拠記録は、後日の確認時に保存したものです。必要に応じて、取引時の資料と照合してください。"
+
+msgid "Review this finding."
+msgstr "この指摘を確認してください。"
+
+msgid "Start date"
+msgstr "開始日"
+
+msgid "End date"
+msgstr "終了日"
+
+msgid "Start order audit"
+msgstr "注文の監査を開始"
+
+msgid "Audit history"
+msgstr "監査履歴"
+
+msgid "Queued or running"
+msgstr "実行待ち・実行中"
+
+msgid "Previous findings"
+msgstr "前の指摘"
+
+msgid "Next findings"
+msgstr "次の指摘"
+
+msgid "Print full audit report"
+msgstr "監査結果をすべて印刷"
+
+msgid "Audit findings"
+msgstr "監査結果"
+
+msgid "Orders checked: %d"
+msgstr "確認した注文: %d件"
+
+msgid "Priority"
+msgstr "重要度"
+
+msgid "Type of finding"
+msgstr "指摘の種類"
+
+msgid "Finding and action"
+msgstr "指摘と確認方法"
+
+msgid "Order #%1$d, line #%2$d"
+msgstr "注文 #%1$d・明細 #%2$d"
+
+msgid "Review settings"
+msgstr "設定を確認"
+
+msgid "This audit has not finished."
+msgstr "この監査はまだ完了していません。"
+
+msgid "The tax table contains duplicate rules with the same area, class, percentage, priority and flags. Review the rates without city or postcode restrictions."
+msgstr "税率表に、地域・税金クラス・税率・優先順位・「複合」と「配送」の設定が同じ行が複数あります。市区町村や郵便番号を指定していない税率を確認してください。"
+
+msgid "The last batch could not finish. The next background run will retry it."
+msgstr "前回の一括処理を最後まで実行できませんでした。次の自動実行で、もう一度処理します。"
+
+msgid "Another plugin has registered a WooCommerce tax rate filter. Verify its effect with a test order."
+msgstr "ほかのプラグインが、WooCommerce の税率を変更できるフィルターを登録しています。テスト注文で影響を確認してください。"
+
+msgid "This report compares saved order lines with their recorded evidence and shows store settings observed during the audit."
+msgstr "保存された注文明細を、根拠記録と照合した結果です。店舗の設定は、監査した時点の状態を表示しています。"
+
+msgid "Shop dashboard and setup"
+msgstr "店舗ダッシュボードと初回設定"
+
+msgid "Setup"
+msgstr "初回設定"
+
+msgid "TYStudio Japanese Tax and Store Records: tax rules updated"
+msgstr "TY 消費税ナビの法令パックを更新しました"
+
+msgid "Bundled rule version %s is now installed. Review its status and official sources in WordPress."
+msgstr "同梱の法令パックが %s になりました。WordPress の管理画面で、法令の状態と根拠資料を確認してください。"
+
+msgid "Start shop setup: choose your business type, Japanese checkout fields, delivery dates and update notices."
+msgstr "初回設定で、業種、日本向けの購入手続きの入力欄、配達希望日、更新通知を設定してください。"
+
+msgid "Your bundled tax rules were updated to %s."
+msgstr "同梱の法令パックを %s に更新しました。"
+
+msgid "Open shop setup"
+msgstr "初回設定を開く"
+
+msgid "Review tax rules"
+msgstr "法令パックを確認"
+
+msgid "Dismiss notice"
+msgstr "この通知を非表示にする"
+
+msgid "The settings were not saved. Reopen setup and review the current values."
+msgstr "設定を保存できませんでした。初回設定を開き直して、現在の値を確認してください。"
+
+msgid "Retail"
+msgstr "小売"
+
+msgid "Food service"
+msgstr "飲食"
+
+msgid "No online shop"
+msgstr "ネットショップなし"
+
+msgid "Review dine-in and takeaway items separately before preparing your menu notice."
+msgstr "店内飲食と持ち帰りの商品を分けて確認してから、メニューの案内を用意してください。"
+
+msgid "Review catalog classifications, delivery information and the final checkout total."
+msgstr "商品ごとの消費税区分、配送の案内、購入手続きの最後に表示される合計金額を確認してください。"
+
+msgid "Review billing intervals, deliveries and renewal notices for existing subscribers."
+msgstr "継続中の定期購入について、請求の間隔、配送、更新時の案内を確認してください。"
+
+msgid "Review prices in pages and posts, then prepare a notice for your visitors."
+msgstr "固定ページと投稿に載せている価格を確認してから、お客様向けの告知を用意してください。"
+
+msgid "Review product classifications and shelf or catalog prices before publishing a notice."
+msgstr "商品の消費税区分と、店頭やカタログの表示価格を確認してから、お客様向けの告知を出してください。"
+
+msgid "You cannot manage shop setup."
+msgstr "初回設定を変更する権限がありません。"
+
+msgid "Shop settings saved."
+msgstr "店舗設定を保存しました。"
+
+msgid "Enter dates as YYYY-MM-DD, for example 2027-12-29, and join the start and end of a period with ～. You can enter up to 366 closed dates in total."
+msgstr "日付は「2027-12-29」のように半角の数字とハイフンで入力し、期間は「～」でつないでください。休業日は合計366日まで登録できます。"
+
+msgid "Return to setup"
+msgstr "初回設定に戻る"
+
+msgid "Shop setup"
+msgstr "初回設定"
+
+msgid "Setup steps"
+msgstr "初回設定の手順"
+
+msgid "1. Business type"
+msgstr "1. 業種"
+
+msgid "2. Checkout and delivery"
+msgstr "2. 購入手続きと配達"
+
+msgid "3. Update notices and customer notice drafts"
+msgstr "3. 更新通知と告知文のひな形"
+
+msgid "Business type"
+msgstr "業種"
+
+msgid "Enable Japanese name and address fields"
+msgstr "日本向けの氏名・住所欄を有効にする"
+
+msgid "Ask for a requested delivery date and time"
+msgstr "配達希望日と時間帯の入力欄を表示する"
+
+msgid "Closed dates or periods, one per line (e.g. 2027-12-29 ～ 2028-01-03)"
+msgstr "休業日・休業期間 (1行に1件。例: 2027-12-29 ～ 2028-01-03)"
+
+msgid "Available delivery times (one label per line)"
+msgstr "選べる配達時間帯 (1行に1件)"
+
+msgid "Show a dismissible notice when bundled tax rules change"
+msgstr "法令パックが変わったときに、管理画面にお知らせを表示する (閉じられます)"
+
+msgid "Email the site administrator when bundled tax rules change"
+msgstr "法令パックが変わったときに、サイト管理者にメールを送る"
+
+msgid "Preview settings"
+msgstr "変更内容を確認"
+
+msgid "Review your changes"
+msgstr "変更内容の確認"
+
+msgid "Japanese address fields"
+msgstr "日本向けの氏名・住所欄"
+
+msgid "Delivery preferences"
+msgstr "配達希望日時"
+
+msgid "Closed dates"
+msgstr "休業日"
+
+msgid "The saved audit counts could not be read."
+msgstr "保存済みの監査集計を読み取れませんでした。"
+
+msgid "Delivery times"
+msgstr "配達時間帯"
+
+msgid "Dashboard update notices"
+msgstr "管理画面での更新通知"
+
+msgid "Email update notices"
+msgstr "メールでの更新通知"
+
+msgid "Setting"
+msgstr "設定項目"
+
+msgid "Current"
+msgstr "現在"
+
+msgid "After saving"
+msgstr "保存後"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Confirm and save"
+msgstr "確認して保存"
+
+msgid "Shop overview"
+msgstr "店舗の状況"
+
+msgid "No supported online shop detected"
+msgstr "対応するネットショップのプラグインが見つかりません"
+
+msgid "Shop country and currency"
+msgstr "店舗の国と通貨"
+
+msgid "Published products without a tax classification: %s"
+msgstr "消費税区分が未設定の公開商品: %s件"
+
+msgid "Japanized for WooCommerce is active. It handles overlapping address and delivery fields."
+msgstr "Japanized for WooCommerce が有効です。重なる住所と配達の欄は、Japanized for WooCommerce が表示します。"
+
+msgid "Next start date in this rule pack: %1$s (%2$d days, Japan time)."
+msgstr "この法令パックの次の適用開始日: %1$s (日本時間で、あと%2$d日)"
+
+msgid "Scheduled jobs: %d"
+msgstr "予約中の作業: %d件"
+
+msgid "Last completed audit (Japan time): %s"
+msgstr "最後に完了した監査 (日本時間): %s"
+
+msgid "%s (Japan time)"
+msgstr "%s (日本時間)"
+
+msgid "No completed audit recorded."
+msgstr "完了した監査はまだありません。"
+
+msgid "Shop checklist"
+msgstr "店舗で確認すること"
+
+msgid "Preview prices and review rounding"
+msgstr "価格を試算し、端数処理を確認する"
+
+msgid "Published checkout page detected. Open it to inspect the final confirmation."
+msgstr "公開中の購入手続きページがあります。ページを開いて、最終確認の表示を確かめてください。"
+
+msgid "Check that your checkout page is published and contains a WooCommerce checkout."
+msgstr "購入手続きページが公開されていて、WooCommerce の購入手続きが含まれているか確認してください。"
+
+msgid "Check quantity, total and fees, payment, delivery, cancellation, and any order deadline on the final screen."
+msgstr "最終確認の画面で、数量、合計金額と手数料、支払い、配送、キャンセルや返品の条件、申込期限 (ある場合) の表示を確認してください。"
+
+msgid "Customer notices and FAQ drafts"
+msgstr "告知文・よくある質問のひな形"
+
+msgid "Edit these drafts and copy them into your own pages when ready."
+msgstr "ひな形の角括弧で囲んだ部分を店舗の内容に書き換えてから、必要なページにコピーしてお使いください。"
+
+msgid "Customer notice draft"
+msgstr "お客様向け告知文"
+
+msgid "Customer FAQ draft"
+msgstr "よくある質問のひな形"
+
+msgid "Mail-order disclosures page draft"
+msgstr "特定商取引法に基づく表記のひな形"
+
+msgid "Seller: [business name, responsible person, address and phone]. Prices and extra charges: [details]. Payment method and timing: [details]. Delivery timing: [details]. Returns and cancellation: [conditions and costs]. Application period and recurring orders, if applicable: [details]."
+msgstr "販売事業者: [名称・運営責任者・所在地・電話番号]\n販売価格と追加料金: [内容]\n支払方法・支払時期: [内容]\n商品の引渡時期・サービスの提供時期: [内容]\n返品・キャンセル: [条件と費用負担]\n申込期間・定期購入の条件: [該当する場合に記載]"
+
+msgid "Consumer Affairs Agency guidance on mail order"
+msgstr "消費者庁「通信販売」"
+
+msgid "No preference"
+msgstr "指定なし"
+
+msgid "Name pronunciation (furigana)"
+msgstr "氏名のふりがな"
+
+msgid "Honorific"
+msgstr "敬称"
+
+msgid "Sama (individual)"
+msgstr "様 (個人宛)"
+
+msgid "Onchu (organization)"
+msgstr "御中 (組織宛)"
+
+msgid "Requested delivery date (YYYY-MM-DD)"
+msgstr "配達希望日 (YYYY-MM-DD)"
+
+msgid "Requested delivery time"
+msgstr "配達希望時間帯"
+
+msgid "Choose today or a later delivery date when the shop is open."
+msgstr "配達希望日は、今日以降の当店の営業日からお選びください。"
+
+msgid "Check the name pronunciation, honorific or requested delivery time."
+msgstr "ふりがな、敬称、配達希望時間帯の入力内容をご確認ください。"
+
+msgid "Apply confirmed replacements"
+msgstr "確認した変更を適用"
+
+msgid "Category ID"
+msgstr "カテゴリー ID"
+
+msgid "Confirm published price replacements"
+msgstr "掲載価格の置き換えの確定"
+
+msgid "Editorial price metadata (display_price, price_text)"
+msgstr "掲載価格のカスタムフィールド (display_price、price_text)"
+
+msgid "Find published prices"
+msgstr "掲載価格を検索"
+
+msgid "Job %1$d · applied %2$d · skipped or failed %3$d"
+msgstr "作業 #%1$d: 適用%2$d件、スキップ・失敗%3$d件"
+
+msgid "Match the price notation"
+msgstr "検索する円表記"
+
+msgid "Matching prices: %d"
+msgstr "見つかった価格: %d件"
+
+msgid "More matches in this field"
+msgstr "この項目のほかの一致を表示"
+
+msgid "Next source page"
+msgstr "次のページの検索結果"
+
+msgid "No editable source on this page."
+msgstr "このページに編集できる項目はありません。"
+
+msgid "No unchanged fields are available to restore."
+msgstr "変更後の値と一致する復元対象はありません。"
+
+msgid "Preview restoration"
+msgstr "復元内容をプレビュー"
+
+msgid "Preview selected replacements"
+msgstr "選んだ価格の置き換えをプレビュー"
+
+msgid "Published excerpts"
+msgstr "公開済み投稿の抜粋"
+
+msgid "Published from (Japan time)"
+msgstr "この日以降に公開 (日本時間)"
+
+msgid "Published post or page content"
+msgstr "公開済みの投稿・固定ページの本文"
+
+msgid "Published price history for site %d"
+msgstr "サイト%dの掲載価格の変更履歴"
+
+msgid "Published prices"
+msgstr "掲載価格の検索置換"
+
+msgid "Published through (Japan time)"
+msgstr "この日までに公開 (日本時間)"
+
+msgid "Regular expression"
+msgstr "正規表現"
+
+msgid "Replacement amount (JPY)"
+msgstr "変更後の金額 (円)"
+
+msgid "Restore %d fields whose published values still match this job."
+msgstr "掲載中の値が、この作業で変更した後のままになっている%d件を復元します。"
+
+msgid "Restore confirmed fields"
+msgstr "確認した項目を復元"
+
+msgid "Review the selected site, source, dates and search expression."
+msgstr "選択したサイト、検索対象、日付、検索式を確認してください。"
+
+msgid "Search source"
+msgstr "検索対象"
+
+msgid "Search visible yen amounts. Text inside tags, scripts and shortcode instructions is skipped. Unknown tax labels require your review."
+msgstr "ページに表示される円の金額を検索します。タグの中の文字、スクリプト、ショートコードの指定は対象外です。税込・税抜が不明な価格は、内容を確認してください。"
+
+msgid "Selected site IDs (comma-separated)"
+msgstr "対象のサイト ID (カンマ区切り)"
+
+msgid "Site %d"
+msgstr "サイト%d"
+
+msgid "Site tagline and editorial widget text"
+msgstr "サイトのキャッチフレーズとウィジェットの文章"
+
+msgid "Skipped: unsupported structure or field size."
+msgstr "スキップ: 未対応の保存形式か、項目のサイズが上限を超えています。"
+
+msgid "Tax excluded"
+msgstr "税抜"
+
+msgid "Tax included"
+msgstr "税込"
+
+msgid "Tax label unknown"
+msgstr "税込・税抜が不明"
+
+msgid "The published price operation could not be confirmed. Refresh the source and review your selections."
+msgstr "掲載価格の変更を確定できませんでした。検索結果を再読み込みして、選んだ内容を確認してください。"
+
+msgid "Price formula for suggestions (optional)"
+msgstr "候補の計算式 (任意)"
+
+msgid "For example, price * 1.1. Suggestions use whole yen rounded half up. Review and select each amount."
+msgstr "例: price * 1.1。候補は1円単位に四捨五入します。金額を1つずつ確認して選んでください。"
+
+msgid "This amount could not be recalculated. Enter it manually."
+msgstr "この金額は再計算できませんでした。金額を入力してください。"
+
+msgid "Download these search results as CSV"
+msgstr "この検索結果を CSV でダウンロード"
+
+msgid "Image candidates from filenames and alternative text"
+msgstr "ファイル名と代替テキストから見つけた画像の候補"
+
+msgid "No image candidates on this page."
+msgstr "このページに該当する画像候補はありません。"
+
+msgid "Source"
+msgstr "取得元"
+
+msgid "Source ID"
+msgstr "項目 ID"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Context"
+msgstr "前後の文章"
+
+msgid "Amount (JPY)"
+msgstr "金額 (円)"
+
+msgid "Tax label"
+msgstr "税込・税抜の表記"
+
+msgid "Orders reviewed: %1$d. Findings: %2$d."
+msgstr "監査した注文: %1$d件、指摘: %2$d件"
+
+msgid "Inspect the saved checkout layout"
+msgstr "保存された購入手続きの構成を確認する"
+
+msgid "Order items and quantities"
+msgstr "商品と数量"
+
+msgid "Order totals"
+msgstr "合計金額"
+
+msgid "Payment method"
+msgstr "支払方法"
+
+msgid "Delivery method"
+msgstr "配送方法"
+
+msgid "Terms"
+msgstr "利用規約"
+
+msgid "Order confirmation button"
+msgstr "注文確定ボタン"
+
+msgid "Block present"
+msgstr "ブロックあり"
+
+msgid "Check in the storefront"
+msgstr "公開画面で確認が必要"
+
+msgid "Classic checkout builds its fields when a customer opens the page. Check the final screen with an item in the cart."
+msgstr "クラシック購入手続きの入力欄は、お客様がページを開いたときに作られます。カートに商品を入れて、最終確認の画面で確認してください。"
+
+msgid "Open the checkout page"
+msgstr "購入手続きページを開く"
+
+msgid "The selected fields are too large for one confirmation. Select fewer or smaller fields."
+msgstr "選んだ項目が多すぎるか大きすぎるため、1回で確認できません。項目を減らすか、小さい項目を選んでください。"
+
+msgid "The checkout details could not be saved. Please try again."
+msgstr "ご注文の情報を保存できませんでした。もう一度お試しください。"
+
+msgid "Site %d has saved edits awaiting a page-cache refresh. The background worker will retry."
+msgstr "サイト%dに、ページキャッシュの更新を待っている保存済みの変更があります。バックグラウンドの処理で再試行します。"
+
+msgid "Review the tax label before selecting this price"
+msgstr "この価格を選ぶ前に、税込・税抜を確認"
+
+msgid "Keep the tax label unknown"
+msgstr "税込・税抜は不明のままにする"
+
+msgid "Review each selected price whose tax label is unknown."
+msgstr "税込・税抜が不明な価格は、1つずつ内容を確認してから選んでください。"
+
+msgid "Monthly sales and refunds"
+msgstr "月別の売上と返金"
+
+msgid "Recorded rate"
+msgstr "記録された税率"
+
+msgid "Classification"
+msgstr "区分"
+
+msgid "Sales excluding tax (JPY)"
+msgstr "税抜売上 (円)"
+
+msgid "Sales tax (JPY)"
+msgstr "売上の税額 (円)"
+
+msgid "Refunds excluding tax (JPY)"
+msgstr "税抜返金 (円)"
+
+msgid "Refund tax (JPY)"
+msgstr "返金の税額 (円)"
+
+msgid "Multiple rates, allocation unknown"
+msgstr "複数の税率 (内訳不明)"
+
+msgid "Rate not recorded"
+msgstr "税率の記録なし"
+
+msgid "Shipping"
+msgstr "送料"
+
+msgid "Order fee"
+msgstr "注文手数料"
+
+msgid "Classification not recorded"
+msgstr "区分の記録なし"
+
+msgid "Paid orders included"
+msgstr "集計した入金済みの注文数"
+
+msgid "Refund records included"
+msgstr "集計した返金件数"
+
+msgid "Orders outside the paid selection"
+msgstr "入金日・注文ステータスの条件から外れた注文数"
+
+msgid "Non-JPY or unknown currency records excluded"
+msgstr "日本円以外または通貨不明のため除外した件数"
+
+msgid "Records excluded for fractional or inconsistent amounts"
+msgstr "1円未満の端数や金額の食い違いで除外した件数"
+
+msgid "Records unavailable or moved during reading"
+msgstr "読み取り中に削除または移動された件数"
+
+msgid "Sales balance without an item allocation (JPY, including tax)"
+msgstr "明細に配分されていない売上差額 (税込・円)"
+
+msgid "Refund balance without an item allocation (JPY, including tax)"
+msgstr "明細に配分されていない返金差額 (税込・円)"
+
+msgid "Sales use the order creation month in Japan, a saved payment date and a current paid or refunded status. Refunds use their own creation month. The report reads the current store records and includes item discounts, shipping and fees. It does not determine the tax recognition date."
+msgstr "売上は、注文の作成日 (日本時間) の月で集計します。対象は、入金日が保存されていて、現在のステータスが入金済みか返金済みの注文です。返金は、返金を作成した月に表示します。商品の値引き、送料、手数料を含め、店舗の現在の記録を読み取ります。税務上の計上時期は判定しません。"
+
+msgid "You cannot view this store report."
+msgstr "この店舗の集計を表示する権限がありません。"
+
+msgid "Enter a valid year and month."
+msgstr "有効な年月を入力してください。"
+
+msgid "Month in Japan"
+msgstr "対象月 (日本時間)"
+
+msgid "Show report"
+msgstr "集計を表示"
+
+msgid "The full report could not be calculated. Try again after checking the store records."
+msgstr "すべての注文を集計できませんでした。店舗の記録を確認してから、もう一度お試しください。"
+
+msgid "Rate and classification come from the saved order. A refund uses the linked original line. Review missing and combined rates separately. Unallocated balances are shown including tax."
+msgstr "税率と区分は、保存されている注文から読み取ります。返金は、ひも付いている元の注文明細を使います。税率の記録がない明細と、複数の税率がまとめられた明細は、別に確認してください。明細に配分されていない差額は税込で表示します。"
+
+msgid "No itemized JPY sales or refunds in this selection."
+msgstr "対象月に集計できる、日本円の売上・返金の明細はありません。"
+
+msgid "Download monthly CSV"
+msgstr "月次集計を CSV でダウンロード"
+
+msgid "Sales with unallocated balances"
+msgstr "明細に配分されていない差額のある売上件数"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Order evidence, historical audits and monthly sales reports become available when a supported shop is connected."
+msgstr "対応するネットショップのプラグインが有効になると、注文の根拠記録、過去の注文の監査、月次の売上集計を使えます。"
+
+msgid "Review required"
+msgstr "要確認"
+
+msgid "Refunds with unallocated balances"
+msgstr "明細に配分されていない差額のある返金件数"
+
+msgid "The saved price history could not be read. Reload the page to try again."
+msgstr "掲載価格の変更履歴を読み込めませんでした。ページを再読み込みして、もう一度お試しください。"
+
+msgid "Previous page"
+msgstr "前のページ"
+
+msgid "Next page"
+msgstr "次のページ"
+
+msgid "Page %1$d of %2$d"
+msgstr "%2$dページ中%1$dページ"
+
+msgid "Compare tax-inclusive regular prices"
+msgstr "税込の標準価格を比較"
+
+msgid "This comparison requires a taxable item and shop prices entered inclusive of tax."
+msgstr "比較できるのは、課税対象の商品で、WooCommerce の税設定「税込価格」で価格を税込で入力する設定にしている場合です。"
+
+msgid "Starting supply date and time (Japan time)"
+msgstr "基準となる引渡日時 (日本時間)"
+
+msgid "Comparison supply date and time (Japan time)"
+msgstr "比較する引渡日時 (日本時間)"
+
+msgid "Compare prices"
+msgstr "価格を比較"
+
+msgid "Check both dates, the rounding method and the supported yen range."
+msgstr "両方の日時、端数処理、金額が扱える範囲内かを確認してください。"
+
+msgid "Use the current regular price as the starting price. Compare keeping the tax-exclusive or tax-inclusive amount at the second date."
+msgstr "現在の標準価格を、基準日時の税込価格として使います。比較する日時で、税抜価格を保つ場合と税込価格を保つ場合の金額を試算します。"
+
+msgid "Base rate for this category"
+msgstr "この消費税区分の基本税率"
+
+msgid "Rate during the scheduled period"
+msgstr "対象期間中の税率"
+
+msgid "Rate after the scheduled period"
+msgstr "対象期間終了後の税率"
+
+msgid "Keep the tax-exclusive amount"
+msgstr "税抜価格を保つ場合の税込価格"
+
+msgid "Keep the tax-inclusive amount"
+msgstr "税込価格を保つ場合の税込価格"
+
+msgid "Tax rates CSV"
+msgstr "税率 CSV"
+
+msgid "You do not have permission, or this page has expired. Reopen the screen and try again."
+msgstr "この操作を実行する権限がないか、画面の有効期限が切れています。画面を開き直して、もう一度お試しください。"
+
+msgid "Use all ten WooCommerce export columns in their original order."
+msgstr "WooCommerce がエクスポートする10列を、元の順番のまま使ってください。"
+
+msgid "The selection exceeds the limit of 1 MB, 1,000 rates or 5,000 stored rate/location records."
+msgstr "上限を超えています。ファイルは1MB、税率は1,000件、保存済み税率と対象地域を組み合わせた明細は5,000件までです。"
+
+msgid "Select a registered tax class and use that class throughout the CSV. Leave standard rates blank in the file."
+msgstr "登録済みの税金クラスを選び、CSV のすべての行で同じ税金クラスを指定してください。「標準税率」の場合は、CSV の「税区分」列を空欄にします。"
+
+msgid "Choose a local CSV file to compare."
+msgstr "比較する CSV ファイルを、お使いのコンピューターから選んでください。"
+
+msgid "Use a two-letter country code, an asterisk or an empty country."
+msgstr "国コードは、英字2文字、半角の *、または空欄にしてください。"
+
+msgid "Enter an unsigned percentage with up to three integer digits and four decimal places."
+msgstr "税率は、整数部3桁・小数部4桁までの、符号のない数字で入力してください。"
+
+msgid "Enter a nonnegative whole priority that fits the WooCommerce database."
+msgstr "優先順位には、WooCommerce に保存できる範囲の0以上の整数を入力してください。"
+
+msgid "Compound and shipping must each contain 0 or 1."
+msgstr "「複合」と「配送」の列には、それぞれ0か1を入力してください。"
+
+msgid "Review the postcode and city lists. Separate supported locations with semicolons."
+msgstr "郵便番号と市区町村の一覧を確認してください。複数の地域は、半角のセミコロンで区切ります。"
+
+msgid "A cell contains text that cannot be imported. Remove control characters, a leading =, +, @ or - (also full-width), any <, a percent sign (%) directly followed by two characters from 0-9 and A-F such as EC, and spaces at either end or in a row. State code and Tax name can have up to 200 characters."
+msgstr "取り込めない文字を含むセルがあります。制御文字、先頭の「=」「+」「@」「-」(全角を含む)、「<」、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」)、前後の空白、連続した空白を取り除いてください。都道府県/州コードと税率名称は200文字までです。"
+
+msgid "Check the ten CSV fields, quoting and UTF-8 text on a single line per rate."
+msgstr "CSV の10列、引用符、文字コード (UTF-8) を確認してください。税率は1件を1行に書きます。"
+
+msgid "Row %d."
+msgstr "%d行目:"
+
+msgid "The complete tax rate table could not be read. Check the store database and try again."
+msgstr "税率表を最後まで読み取れませんでした。サイトのデータベースを確認してから、もう一度お試しください。"
+
+msgid "Local tax rates CSV"
+msgstr "手元の税率 CSV"
+
+msgid "Export saved rates"
+msgstr "登録済みの税率をエクスポート"
+
+msgid "Compare CSV"
+msgstr "CSV と照合"
+
+msgid "Tax rate comparison"
+msgstr "税率の照合結果"
+
+msgid "Matching rows: %1$d. Only in store: %2$d. Only in CSV: %3$d."
+msgstr "一致した行: %1$d件、WooCommerce だけにある行: %2$d件、CSV だけにある行: %3$d件"
+
+msgid "Saved settings"
+msgstr "WooCommerce の登録内容"
+
+msgid "Uploaded CSV"
+msgstr "アップロードした CSV"
+
+msgid "Review rows with the same area and priority."
+msgstr "対象地域と優先順位が同じ行があります。内容を確認してください。"
+
+msgid "%1$s: rows %2$d and %3$d"
+msgstr "%1$s: %2$d行目と%3$d行目"
+
+msgid "Execution result and email"
+msgstr "実行結果とメール"
+
+msgid "Results include currently editable products only."
+msgstr "結果には、現在編集できる商品だけを含めています。"
+
+msgid "Applied changes"
+msgstr "変更済み"
+
+msgid "Skipped after another edit"
+msgstr "ほかの編集があったため見送り"
+
+msgid "Outcome needs verification"
+msgstr "実行結果の確認が必要"
+
+msgid "Unavailable or expired"
+msgstr "対象外または期限切れ"
+
+msgid "Unprocessed items"
+msgstr "未処理"
+
+msgid "Total change in regular prices (JPY)"
+msgstr "変更した商品の標準価格の差額合計 (円)"
+
+msgid "Amount unavailable"
+msgstr "金額を集計できません"
+
+msgid "Products requiring attention (first 20)"
+msgstr "確認が必要な商品 (最初の20件)"
+
+msgid "The result will be available when processing finishes."
+msgstr "処理が終わると、ここに結果が表示されます。"
+
+msgid "View all item statuses"
+msgstr "すべての商品の状況を表示"
+
+msgid "WordPress accepted the result email for delivery."
+msgstr "結果メールの送信を WordPress が受け付けました。"
+
+msgid "Delivery has started. Check your inbox; a second copy will not be sent automatically."
+msgstr "送信を開始しました。受信箱を確認してください。同じメールは自動では再送しません。"
+
+msgid "The result email could not be delivered. The report is available here."
+msgstr "結果メールを送信できませんでした。結果はこの画面で確認できます。"
+
+msgid "Email this result to my account"
+msgstr "この結果を自分のメールアドレスに送る"
+
+msgid "Cancel this result email"
+msgstr "この結果メールの送信を取り消す"
+
+msgid "Catalog job #%d result"
+msgstr "商品変更の作業 #%dの結果"
+
+msgid "Standard rates"
+msgstr "標準税率"
+
+msgid "Tax class"
+msgstr "税金クラス"
+
+msgid "The shop overview could not be read. Reload the page to try again."
+msgstr "店舗の状況を読み込めませんでした。ページを再読み込みしてください。"
+
+msgid "Saved filters could not be read. Reload the page to try again."
+msgstr "保存した絞り込み条件を読み込めませんでした。ページを再読み込みしてください。"
+
+msgid "This saved filter is unavailable. Select another filter."
+msgstr "選んだ絞り込み条件は使えません。別の条件を選んでください。"
+
+msgid "The save could not be confirmed. Reload the page and check your saved filters."
+msgstr "保存を確認できませんでした。ページを再読み込みし、保存済みの絞り込み条件を確認してください。"
+
+msgid "Welcart records"
+msgstr "Welcart の記録"
+
+msgid "You cannot view Welcart records."
+msgstr "Welcart の記録を表示する権限がありません。"
+
+msgid "Back to catalog and orders"
+msgstr "商品と注文の一覧に戻る"
+
+msgid "Order not found."
+msgstr "注文が見つかりません。"
+
+msgid "Welcart SKU prices"
+msgstr "Welcart の SKU 別価格"
+
+msgid "SKU name"
+msgstr "SKU 名"
+
+msgid "Saved price"
+msgstr "保存されている価格"
+
+msgid "Current tax category"
+msgstr "現在の消費税区分"
+
+msgid "Welcart orders"
+msgstr "Welcart の注文"
+
+msgid "View saved lines"
+msgstr "保存済みの明細を表示"
+
+msgid "The Welcart records could not be read. Reload this page to try again."
+msgstr "Welcart の記録を読み取れませんでした。ページを再読み込みしてください。"
+
+msgid "No saved tax rate"
+msgstr "税率の記録なし"
+
+msgid "Check the original tax records"
+msgstr "要確認 (元の税率の記録を確認)"
+
+msgid "Recorded tax amount"
+msgstr "記録された税額"
+
+msgid "Tax rate at sale"
+msgstr "販売時の税率"
+
+msgid "No saved order lines on this page."
+msgstr "このページに保存済みの注文明細はありません。"
+
+msgid "More order lines"
+msgstr "注文明細の続き"
+
+msgid "SKU"
+msgstr "SKU コード"
+
+msgid "Item"
+msgstr "商品"
+
+msgid "Quantity"
+msgstr "数量"
+
+msgid "Order ID"
+msgstr "注文 ID"
+
+msgid "Open a new WooCommerce order"
+msgstr "追加請求用の新規注文を開く"
+
+msgid "Delivery settlement"
+msgstr "引渡し後の差額精算"
+
+msgid "You cannot manage settlements for this order."
+msgstr "この注文の差額精算を管理する権限がありません。"
+
+msgid "Use whole yen. The original payment must be positive and the initial net receipts cannot exceed that payment."
+msgstr "金額は1円単位の整数で入力してください。当初の決済額は1円以上で、最初の精算前の受領残高は当初の決済額以下にしてください。"
+
+msgid "Enter the reason or reference in up to 150 characters. It cannot contain < or a percent sign (%) directly followed by two characters from 0-9 and A-F, such as EC. Put a space after the percent sign."
+msgstr "理由や参照番号は150文字以内で入力してください。「<」と、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。「%」の後ろには空白を入れてください。"
+
+msgid "The verified receipts equal the final amount. No adjustment is due."
+msgstr "確認済みの受領残高と確定額が一致しています。差額精算は不要です。"
+
+msgid "Approval requires a JPY order with a payment date and a recorded delivery for every unit."
+msgstr "承認できるのは、日本円の注文で、入金日があり、すべての数量の引渡しが記録されている場合です。"
+
+msgid "Check the original payment and the net receipts carried forward from the last confirmed settlement."
+msgstr "当初の決済額と、直近の精算から繰り越した受領残高を照合してください。"
+
+msgid "Confirm the statement beside the checkbox before recording."
+msgstr "記録する前に、チェックボックスの横の内容を確認して、チェックを入れてください。"
+
+msgid "Open a WooCommerce order to review its settlement."
+msgstr "差額精算を確認するには、WooCommerce の注文を開いてください。"
+
+msgid "Open an order from the WooCommerce order list, then choose the Delivery settlement button in the General column of the order screen."
+msgstr "WooCommerce の注文一覧から注文を開き、注文画面の「一般」欄にある「引渡し後の差額精算」ボタンを押してください。"
+
+msgid "The form or order changed. Open the settlement screen again and review the current records."
+msgstr "入力画面か注文が更新されました。差額精算の画面を開き直して、現在の記録を確認してください。"
+
+msgid "Settlement records are unavailable. Check the history before retrying."
+msgstr "差額精算の記録を読み書きできませんでした。もう一度実行する前に、履歴を確認してください。"
+
+msgid "Approved — awaiting funds verification"
+msgstr "承認済み (入出金の確認待ち)"
+
+msgid "Funds verified"
+msgstr "入出金を確認済み"
+
+msgid "Voided before any funds moved"
+msgstr "入出金の前に取り消し"
+
+msgid "Original payment verified against the receipt (JPY)"
+msgstr "証憑で確認した当初の決済額 (円)"
+
+msgid "Verified net receipts before this adjustment (JPY)"
+msgstr "今回の精算前の受領残高 (円)"
+
+msgid "Final amount due after delivery, including tax and shipping (JPY)"
+msgstr "引渡し後の確定額 (税・送料込み、円)"
+
+msgid "Reason and reference for the final amount"
+msgstr "確定額の根拠・参照番号"
+
+msgid "Bank or gateway reference for the verified movement of funds"
+msgstr "入出金を確認した銀行・決済事業者の取引参照番号"
+
+msgid "Reason for withdrawing the unused approval"
+msgstr "実行前に承認を取り消す理由"
+
+msgid "Review this entry"
+msgstr "入力内容を確認"
+
+msgid "I verified the delivery, the actual receipts and the final amount from the transaction records. I authorize this adjustment."
+msgstr "引渡しの記録、実際の受領額、確定額を証憑と照合しました。この差額精算を承認します。"
+
+msgid "I verified evidence that the full approved amount was collected or returned. Record the settlement as complete."
+msgstr "承認額の全額について、入金または返金の証憑を確認しました。精算完了として記録します。"
+
+msgid "I verified that no funds moved and no payment request or transfer is outstanding. Withdraw this approval."
+msgstr "入出金がなく、未処理の請求・振込指示もないことを確認しました。この承認を取り消します。"
+
+msgid "Confirm and record"
+msgstr "確定して記録"
+
+msgid "Order"
+msgstr "注文"
+
+msgid "Back to settlement"
+msgstr "差額精算に戻る"
+
+msgid "Current WooCommerce order total"
+msgstr "WooCommerce の現在の注文合計"
+
+msgid "Use the settlement statement and actual payment records. Exclude bill-stage simulations. Enter reference numbers only, without personal or card details."
+msgstr "精算明細と、実際の入出金の記録を使ってください。法案段階の試算は使わないでください。証憑は参照番号だけを入力し、個人情報やカード情報は書かないでください。"
+
+msgid "Collect the approved difference by bank transfer or a separate pending WooCommerce order for the same customer. Share the customer payment link from that separate order. Verify the receipt before recording completion."
+msgstr "承認した差額は、銀行振込か、同じお客様あての別の「支払い待ち」の WooCommerce 注文で受け取ってください。お客様には、その別の注文の「お客様決済ページ」を案内します。入金を確認してから、精算完了を記録してください。"
+
+msgid "Return the approved difference with your gateway or bank. A manual WooCommerce refund records an entry only. Verify the returned funds before recording completion."
+msgstr "承認した差額は、決済サービスか銀行を通じて返金してください。WooCommerce の手動の返金は記録を残すだけで、送金はしません。返金されたことを確認してから、精算完了を記録してください。"
+
+msgid "Withdraw an unused approval"
+msgstr "入出金前の承認を取り消す"
+
+msgid "Settlement history"
+msgstr "差額精算の履歴"
+
+msgid "Staff ID"
+msgstr "担当者 ID"
+
+msgid "Proposed start date (Japan time)"
+msgstr "法案上の開始予定日 (日本時間)"
+
+msgid "Next start date (Japan time)"
+msgstr "次の適用開始日 (日本時間)"
+
+msgid "Scheduled jobs"
+msgstr "予約中の作業"
+
+msgid "High priority findings in the last completed audit"
+msgstr "最後に完了した監査の重要な指摘"
+
+msgid "Store activity could not be read. Reload to try again."
+msgstr "店舗の作業状況を読み込めませんでした。ページを再読み込みしてください。"
+
+msgid "Review order audits"
+msgstr "注文の監査結果を確認"
+
+msgid "Available document types"
+msgstr "発行できる帳票"
+
+msgid "No document type is turned on. Ask a shop manager to select one in Document settings on this screen."
+msgstr "発行できる帳票が1つも選ばれていません。この画面の「帳票設定」で帳票を選ぶよう、ショップ運営者か管理者に依頼してください。"
+
+msgid "No document type is turned on. Select at least one under Available document types in Document settings on this screen."
+msgstr "発行できる帳票が1つも選ばれていません。この画面の「帳票設定」で、「発行できる帳票」から1つ以上選んでください。"
+
+msgid "Back to order documents"
+msgstr "注文の帳票画面に戻る"
+
+msgid "Buyer registration number"
+msgstr "購入者の登録番号"
+
+msgid "Enter dates up to today in Japan time. For a qualified credit note, the return date cannot be earlier than the transaction date, and items with a recorded delivery need their delivery date as the transaction date."
+msgstr "日付は日本時間の今日までで入力してください。適格返還請求書では、対価の返還等を行った日を取引年月日より前にできません。また、引渡しを記録した商品は、引き渡した日を取引年月日にしてください。"
+
+msgid "The recorded delivery quantities do not match the ordered quantities, or a split delivery has a unit price that is not a whole yen amount. Check Deliveries and receipts."
+msgstr "記録した引渡数量が注文数量と一致しないか、分けて引き渡した商品の単価が1円単位になりません。「引渡し・領収記録」を確認してください。"
+
+msgid "A receipt needs a paid order. If you recorded receipts, their total must equal the order total, and no delivery settlement may be waiting for funds. Check the order status, Deliveries and receipts, and Delivery settlement."
+msgstr "領収書は、入金済みの注文に発行できます。領収を記録している場合は、その合計が注文金額と一致し、入出金の確認待ちの差額精算がないことも必要です。注文ステータス、「引渡し・領収記録」、「引渡し後の差額精算」を確認してください。"
+
+msgid "Delivery note"
+msgstr "納品書"
+
+msgid "Description"
+msgstr "取引内容"
+
+msgid "Document number"
+msgstr "発行番号"
+
+msgid "Document preview"
+msgstr "帳票のプレビュー"
+
+msgid "Document settings"
+msgstr "帳票設定"
+
+msgid "Document type"
+msgstr "帳票の種類"
+
+msgid "Enter the issuer and recipient, each in up to 640 bytes (about 210 full-width characters). They cannot contain < or >, or a percent sign (%) directly followed by two characters from 0-9 and A-F, such as EC. Put a space after the percent sign."
+msgstr "発行者名と宛名を入力してください。それぞれ640バイト (全角でおよそ210文字) 以内で、「<」「>」と、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。「%」の後ろには空白を入れてください。"
+
+msgid "Qualified invoices and qualified credit notes need the issuer’s registration number: T followed by 13 digits. A buyer registration number, if entered, uses the same format. This plugin checks the format only. Confirm the number on the National Tax Agency’s publication site."
+msgstr "適格請求書・適格返還請求書には、発行者の登録番号 (半角の T と13桁の数字) が必要です。購入者の登録番号を入れる場合も同じ形式です。本プラグインは書式だけを確認します。番号は、国税庁の「適格請求書発行事業者公表サイト」で確認してください。"
+
+msgid "Check Document settings. Enter the issuer in up to 640 bytes (about 210 full-width characters), without < or >, or a percent sign (%) directly followed by two characters from 0-9 and A-F, such as EC. Leave the issuer registration number blank or enter T followed by 13 digits."
+msgstr "「帳票設定」を確認してください。発行者名は640バイト (全角でおよそ210文字) 以内で、「<」「>」と、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。発行者の登録番号は空欄にするか、半角の T と13桁の数字で入力してください。"
+
+msgid "Find documents"
+msgstr "帳票を検索"
+
+msgid "To issue a document, use the Order documents button on an order screen, or enter an order ID and choose Find documents."
+msgstr "帳票を発行するには、注文画面の「注文の帳票」ボタンを使うか、ここで注文 ID を入力して「帳票を検索」を選んでください。"
+
+msgid "Gift delivery note"
+msgstr "ギフト納品書"
+
+msgid "I checked the transaction date, buyer, issuer, registration, and amounts against this order."
+msgstr "この注文と照らし合わせて、取引年月日、宛名、発行者、登録番号、金額を確認しました。"
+
+msgid "Invoices spanning multiple recorded delivery dates"
+msgstr "引渡日が複数ある注文の請求書"
+
+msgid "Issue a document"
+msgstr "帳票を発行"
+
+msgid "Issue and save copy"
+msgstr "発行して控えを保存"
+
+msgid "Issue date (Japan)"
+msgstr "発行日 (日本時間)"
+
+msgid "Issued copies"
+msgstr "発行済みの控え"
+
+msgid "Issuer"
+msgstr "発行者"
+
+msgid "Issuer registration number"
+msgstr "発行者の登録番号"
+
+msgid "Items"
+msgstr "取引明細"
+
+msgid "Net amount (JPY)"
+msgstr "税抜金額 (円)"
+
+msgid "Net subtotals by transaction date (JPY)"
+msgstr "取引日別の税抜小計 (円)"
+
+msgid "Older copies"
+msgstr "以前の控え"
+
+msgid "One invoice with dated subtotals"
+msgstr "1通の請求書に取引日別の小計を表示"
+
+msgid "Order documents"
+msgstr "注文の帳票"
+
+msgid "Partially refunded"
+msgstr "一部返金済み"
+
+msgid "Payment date"
+msgstr "領収日"
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "Preview before issuing"
+msgstr "発行前に確認"
+
+msgid "Qualified credit note"
+msgstr "適格返還請求書"
+
+msgid "Qualified invoice"
+msgstr "適格請求書"
+
+msgid "Recipient"
+msgstr "宛名"
+
+msgid "Reduced-rate item"
+msgstr "軽減税率対象"
+
+msgid "Refund for the credit note"
+msgstr "適格返還請求書の対象となる返金"
+
+msgid "Refunded"
+msgstr "返金済み"
+
+msgid "Reissue"
+msgstr "再発行"
+
+msgid "Return date"
+msgstr "対価の返還等を行った日"
+
+msgid "Review document"
+msgstr "発行内容の確認"
+
+msgid "Rounding per rate"
+msgstr "税率ごとの端数処理"
+
+msgid "Save settings"
+msgstr "設定を保存"
+
+msgid "Separate invoice for each date"
+msgstr "取引日ごとに請求書を分ける"
+
+msgid "Tax breakdown (JPY)"
+msgstr "税率ごとの内訳 (円)"
+
+msgid "Tax classification"
+msgstr "税区分"
+
+msgid "The document archive could not be read."
+msgstr "帳票の控えを読み込めませんでした。"
+
+msgid "The form expired or you do not have permission. Reopen Order documents and try again."
+msgstr "入力画面の有効期限が切れたか、権限がありません。「注文の帳票」を開き直して、もう一度お試しください。"
+
+msgid "No order with this ID is available to you. Check the order ID."
+msgstr "この ID の注文は見つからないか、表示する権限がありません。注文 ID を確認してください。"
+
+msgid "The document operation could not be completed. Review the order and try again."
+msgstr "帳票の操作を完了できませんでした。注文の内容を確認してから、もう一度お試しください。"
+
+msgid "The reviewed details have changed. Open a fresh preview before issuing."
+msgstr "確認した後に内容が変わりました。発行する前に、もう一度プレビューしてください。"
+
+msgid "This copy is unavailable."
+msgstr "この控えを表示できません。"
+
+msgid "This original has already been issued. Open its saved copy or select Reissue."
+msgstr "この帳票は発行済みです。保存した控えを開くか、「再発行」を選んでください。"
+
+msgid "This plugin does not replace tax judgment. Consult a tax professional about individual circumstances."
+msgstr "本プラグインは税務の判断に代わるものではありません。個別の事情については税理士にご相談ください。"
+
+msgid "Transaction date"
+msgstr "取引年月日"
+
+msgid "Use your browser’s Print command to print or save a PDF."
+msgstr "ブラウザーの印刷機能で、印刷や PDF での保存ができます。"
+
+msgid "The approved preview is no longer available. Compare the CSV again before adding rates."
+msgstr "確認したプレビューは使えなくなりました。税率を追加する前に、もう一度 CSV を比較してください。"
+
+msgid "This database cannot apply and undo tax rates in one transaction. You can still compare or export rates."
+msgstr "このデータベースでは、税率の追加と取り消しを安全にまとめて実行できません。比較とエクスポートは使えます。"
+
+msgid "Compare a local CSV with one WooCommerce tax class. Review each proposed addition before saving. Existing rates are preserved."
+msgstr "手元の CSV を、WooCommerce の税金クラス1つと比較します。追加する候補を確認してから保存します。登録済みの税率はそのまま残ります。"
+
+msgid "Saved import receipt for %d added rates."
+msgstr "追加した税率%d件の記録を「取込履歴」に保存しました。"
+
+msgid "Check the import history and try again. A database operation could not be confirmed."
+msgstr "データベースの操作を確認できませんでした。取込履歴を確認してから、もう一度お試しください。"
+
+msgid "Import history could not be read."
+msgstr "取込履歴を読み込めませんでした。"
+
+msgid "Already saved"
+msgstr "登録済み"
+
+msgid "Needs review; skipped"
+msgstr "要確認 (追加しない)"
+
+msgid "Ready to add"
+msgstr "追加可能"
+
+msgid "Proposed additions"
+msgstr "追加候補"
+
+msgid "Rows that may share an area and priority are held for review. Only rows marked ready will be added."
+msgstr "対象地域と優先順位が重なるおそれのある行は、要確認として保留します。「追加可能」の行だけを追加します。"
+
+msgid "Row %1$d · %2$s · %3$s"
+msgstr "%1$d行目 · %2$s · %3$s"
+
+msgid "Approve and add ready rows"
+msgstr "確認した行を追加"
+
+msgid "Removed %1$d imported rates. Left %2$d edited or missing rates untouched."
+msgstr "追加した税率を%1$d件取り消しました。手動で変更または削除された%2$d件はそのままです。"
+
+msgid "Import history"
+msgstr "取込履歴"
+
+msgid "%1$s (Japan time) · %2$s · %3$d added"
+msgstr "%1$s (日本時間) · %2$s · 追加%3$d件"
+
+msgid "Older imports"
+msgstr "以前の取込履歴"
+
+msgid "The rows eligible for removal changed. Review this import again in the import history."
+msgstr "取り消せる行が変わりました。取込履歴から、この取り込みをもう一度確認してください。"
+
+msgid "Confirm import undo"
+msgstr "取り込みの取り消しを確認"
+
+msgid "To remove: %1$d. Edited or missing rows to keep: %2$d."
+msgstr "取り消す行: %1$d件。手動で変更または削除されたため残す行: %2$d件。"
+
+msgid "Original imported values and current undo decision"
+msgstr "取り込んだときの値と、各行を取り消すかどうか"
+
+msgid "Undo decision"
+msgstr "取り消すかどうか"
+
+msgid "Remove"
+msgstr "取り消す"
+
+msgid "Keep"
+msgstr "残す"
+
+msgid "Confirm removal of the listed unchanged rates"
+msgstr "一覧の変更されていない税率を削除"
+
+msgid "Review rows to undo"
+msgstr "取り消す行を確認"
+
+msgid "National Tax Agency invoice Q&A"
+msgstr "国税庁「インボイス制度に関する Q&A」"
+
+msgid "Payments received by date (JPY)"
+msgstr "領収日ごとの金額 (円)"
+
+msgid "Q54 · Qualified invoice details"
+msgstr "問54: 適格請求書に記載が必要な事項"
+
+msgid "Q57 · Rounding per rate"
+msgstr "問57: 適格請求書に記載する消費税額等の端数処理"
+
+msgid "Q60 · Qualified credit note details"
+msgstr "問60: 適格返還請求書の記載事項"
+
+msgid "Q61 · Original transaction date"
+msgstr "問61: 返還等の基となった取引年月日"
+
+msgid "Connected shop: %s"
+msgstr "連携中のネットショップ: %s"
+
+msgid "No shop connected"
+msgstr "連携中のネットショップなし"
+
+msgid "Order audits"
+msgstr "注文の監査"
+
+msgid "Next steps"
+msgstr "次にすること"
+
+msgid "Product data could not be read. Reload and look up the SKU again."
+msgstr "商品情報を読み込めませんでした。ページを再読み込みして、もう一度 SKU を検索してください。"
+
+msgid "Delivery calendar"
+msgstr "配達カレンダー"
+
+msgid "Days before the first delivery date"
+msgstr "注文の受付から最初の配達日までの日数"
+
+msgid "Days offered from the first date (blank for no limit)"
+msgstr "最初の配達日から選べる日数 (空欄なら上限なし)"
+
+msgid "Order cutoff in Japan time (at or after this time, count from tomorrow)"
+msgstr "注文の締切 (日本時間。この時刻以降の注文は翌日の受付として数えます)"
+
+msgid "Weekdays unavailable for delivery"
+msgstr "配達しない曜日"
+
+msgid "Order cutoff (Japan time)"
+msgstr "注文の締切 (日本時間)"
+
+msgid "Delivery window (days)"
+msgstr "最初の配達日から選べる日数"
+
+msgid "No limit"
+msgstr "上限なし"
+
+msgid "Requested delivery date"
+msgstr "配達希望日"
+
+msgid "Seller or business name"
+msgstr "販売事業者名"
+
+msgid "Responsible person"
+msgstr "運営責任者"
+
+msgid "Business address"
+msgstr "所在地"
+
+msgid "Contact details"
+msgstr "連絡先"
+
+msgid "Prices and additional charges"
+msgstr "販売価格と追加料金"
+
+msgid "Payment methods and timing"
+msgstr "支払方法・支払時期"
+
+msgid "Delivery or service timing"
+msgstr "商品の引渡時期・サービスの提供時期"
+
+msgid "Returns and cancellation"
+msgstr "返品・キャンセル"
+
+msgid "Other conditions"
+msgstr "その他の取引条件"
+
+msgid "Mail-order disclosures"
+msgstr "特定商取引法に基づく表記"
+
+msgid "To reuse the published details on another page, insert this shortcode."
+msgstr "公開した内容をほかのページでも表示するには、このショートコードを入れてください。"
+
+msgid "Allow public reuse of these details on other pages"
+msgstr "この内容をほかのページでも表示することを許可する"
+
+msgid "No completed audit"
+msgstr "完了した監査なし"
+
+msgid "(%d days remaining)"
+msgstr "(あと%d日)"
+
+msgid "Shop HTTPS settings"
+msgstr "店舗の HTTPS 設定"
+
+msgid "Public PHP error display"
+msgstr "PHP エラーの画面表示"
+
+msgid "Saved WordPress update checks"
+msgstr "WordPress の更新確認結果"
+
+msgid "Shop security"
+msgstr "店舗のセキュリティ"
+
+msgid "Both WordPress addresses use HTTPS"
+msgstr "WordPress アドレスとサイトアドレスがどちらも HTTPS です"
+
+msgid "Review the shop’s HTTPS addresses"
+msgstr "店舗の HTTPS のアドレスを確認してください"
+
+msgid "Checks the saved WordPress and site address schemes. Certificate validity must be checked in the browser."
+msgstr "保存されている WordPress アドレスとサイトアドレスが HTTPS かを確認します。証明書が有効かどうかは、ブラウザーで確認してください。"
+
+msgid "PHP is configured to display errors"
+msgstr "PHP エラーが画面に表示される設定です"
+
+msgid "PHP error display is disabled for this request"
+msgstr "この確認の時点では、PHP エラーの画面表示は無効です"
+
+msgid "Check the storefront’s PHP configuration before opening checkout to the public."
+msgstr "購入手続きを公開する前に、お客様向けの画面でも PHP エラーが表示されない設定か確認してください。"
+
+msgid "WordPress recorded %d available updates"
+msgstr "WordPress の記録では、更新が%d件あります"
+
+msgid "The saved checks list no updates"
+msgstr "保存されている確認結果では、更新はありません"
+
+msgid "Update information is incomplete or older than a week"
+msgstr "更新情報が不足しているか、最後の確認から1週間以上たっています"
+
+msgid "Open WordPress Updates"
+msgstr "WordPress の更新画面を開く"
+
+msgid "Choose which rates to show when shipping is free"
+msgstr "送料無料のときに表示する配送方法を選ぶ"
+
+msgid "Accept payment at the store"
+msgstr "店頭での支払いを受け付ける"
+
+msgid "Accept postal transfers"
+msgstr "郵便振替を受け付ける"
+
+msgid "Account holder"
+msgstr "口座名義"
+
+msgid "Account type"
+msgstr "口座種別"
+
+msgid "Add a fixed fee to WooCommerce cash on delivery"
+msgstr "WooCommerce の代金引換に定額の手数料を加える"
+
+msgid "Add branch and account type to the selected WooCommerce bank account"
+msgstr "選んだ WooCommerce の振込口座に、支店名と口座種別を加える"
+
+msgid "Awaiting manual payment confirmation by the shop."
+msgstr "店舗による入金の確認を待っています。"
+
+msgid "Branch name"
+msgstr "支店名"
+
+msgid "Cash-on-delivery fee"
+msgstr "代引手数料"
+
+msgid "Choose an available payment method and try again."
+msgstr "ご利用いただけるお支払い方法をお選びのうえ、もう一度お試しください。"
+
+msgid "Current account"
+msgstr "当座預金"
+
+msgid "Domestic bank transfer"
+msgstr "国内銀行振込"
+
+msgid "Domestic manual payments"
+msgstr "国内振込・店頭払い・代金引換"
+
+msgid "Fee in yen before any tax"
+msgstr "手数料の税抜金額 (円)"
+
+msgid "For Japanese shops accepting yen. Confirm payment at the bank, post office or store."
+msgstr "円で支払いを受ける日本の店舗向けです。入金は、銀行、郵便局、店頭で確認してください。"
+
+msgid "Japanized for WooCommerce is active. Its domestic payment settings take precedence."
+msgstr "Japanized for WooCommerce が有効です。国内の支払方法は、Japanized for WooCommerce の設定が優先されます。"
+
+msgid "Ordinary account"
+msgstr "普通預金"
+
+msgid "Pay at the store"
+msgstr "店頭払い"
+
+msgid "Pay in person at the location provided by the shop."
+msgstr "当店がご案内する場所でお支払いください。"
+
+msgid "Payment instructions"
+msgstr "お支払いのご案内"
+
+msgid "Payment location and instructions"
+msgstr "支払場所とご案内"
+
+msgid "Postal transfer"
+msgstr "郵便振替"
+
+msgid "Postal transfer account number"
+msgstr "振替口座番号"
+
+msgid "Savings account"
+msgstr "貯蓄預金"
+
+msgid "Select an option"
+msgstr "選択してください"
+
+msgid "Select the tax treatment confirmed by the shop."
+msgstr "店舗で確認した、手数料の税の扱いを選んでください。"
+
+msgid "Shop-confirmed fee tax treatment"
+msgstr "手数料の税の扱い (店舗で確認したもの)"
+
+msgid "The payment settings could not be saved. Reload and check their current values."
+msgstr "支払いの設定を保存できませんでした。ページを再読み込みして、現在の値を確認してください。"
+
+msgid "The postal transfer details appear after you place your order."
+msgstr "郵便振替の口座情報は、ご注文の後にご案内します。"
+
+msgid "The shop needs to review the cash-on-delivery fee. Choose another payment method or contact the shop."
+msgstr "代引手数料の設定を当店で確認する必要があるため、代金引換はご利用いただけません。別のお支払い方法をお選びいただくか、当店にお問い合わせください。"
+
+msgid "WooCommerce bank account"
+msgstr "WooCommerce に登録した振込口座"
+
+msgid "Payment instructions as of the issue date"
+msgstr "お支払いのご案内 (発行日現在)"
+
+msgid "Enter a positive whole-yen fee with up to 14 digits."
+msgstr "手数料は1円以上、14桁以内の整数で入力してください。"
+
+msgid "Postal code"
+msgstr "郵便番号"
+
+msgid "Prefecture"
+msgstr "都道府県"
+
+msgid "Municipality"
+msgstr "市区町村"
+
+msgid "Street address"
+msgstr "町名・番地"
+
+msgid "Building or apartment"
+msgstr "建物名・部屋番号"
+
+msgid "Phone number"
+msgstr "電話番号"
+
+msgid "Billing fields for virtual products (Classic checkout)"
+msgstr "バーチャル商品で省略する請求先の項目 (クラシック購入手続き)"
+
+msgid "Select fields your payment methods can omit. Fields needed to calculate tax by customer location stay visible."
+msgstr "お使いの支払方法で省略できる項目を選んでください。お客様の所在地で税額を計算するのに必要な項目は、表示したままにします。"
+
+msgid "Billing fields omitted for virtual products"
+msgstr "バーチャル商品で省略する請求先の項目"
+
+msgid "Waive the fee when the product subtotal is above this amount (yen; enter 0 to always charge the fee)"
+msgstr "商品小計がこの金額を超えたら代引手数料を無料にする (円。0なら無料にしない)"
+
+msgid "Uses the product subtotal before coupons, with tax as displayed in the cart. Shipping and fees are excluded. At the exact threshold the fee applies."
+msgstr "クーポン適用前の商品小計で判定します。税込・税抜はカートの表示に合わせます。送料と手数料は含みません。基準額ちょうどの場合は、代引手数料がかかります。"
+
+msgid "Login and access restrictions"
+msgstr "ログインとアクセスの制限"
+
+msgid "Require sign-in to access WordPress user profiles via the REST API"
+msgstr "REST API で WordPress のユーザー情報を取得するには、ログインを必須にする"
+
+msgid "Disable plugin and theme file editing in the dashboard"
+msgstr "管理画面でプラグイン・テーマのファイル編集を無効にする"
+
+msgid "Disable XML-RPC sign-in for publishing apps"
+msgstr "投稿用アプリからの XML-RPC でのログインを無効にする"
+
+msgid "Disable XML-RPC pingbacks"
+msgstr "XML-RPC のピンバックを無効にする"
+
+msgid "Reopen Login and access restrictions and review the current values."
+msgstr "「ログインとアクセスの制限」を開き直し、現在の設定を確認してください。"
+
+msgid "Login and access restrictions saved."
+msgstr "ログインとアクセスの制限を保存しました。"
+
+msgid "Shows saved results. WordPress records when it attempts a check; the latest request may not have succeeded."
+msgstr "保存されている結果を表示します。WordPress は確認を試みた時刻を記録するため、最後の確認が成功していない場合があります。"
+
+msgid "Billing name honorific"
+msgstr "請求先の敬称"
+
+msgid "Shipping name honorific"
+msgstr "配送先の敬称"
+
+msgid "Manage WooCommerce bank transfer and accounts"
+msgstr "WooCommerce の銀行振込と振込口座を設定"
+
+msgid "Manage WooCommerce cash on delivery"
+msgstr "WooCommerce の代金引換を設定"
+
+msgid "Limit repeated password failures for each login and connection"
+msgstr "同じアカウント・接続元でパスワードを5回間違えたら、15分間ログインを制限する"
+
+msgid "Hide numeric author lookups and use generic password sign-in errors"
+msgstr "ログインしていない訪問者が、投稿者を番号で調べられないようにし (例: ?author=1)、ログイン失敗時のエラー文を共通にする"
+
+msgid "Too many sign-in attempts for this login and connection. Try again in 15 minutes or reset your password."
+msgstr "このアカウントと接続元からのログインの試行が多すぎます。15分後にもう一度お試しいただくか、パスワードを再設定してください。"
+
+msgid "Check your login details and try again."
+msgstr "ユーザー名またはメールアドレスとパスワードを確認して、もう一度お試しください。"
+
+msgid "The saved login and access restrictions are unreadable. Restore the shop settings from a verified backup."
+msgstr "保存されているログインとアクセスの制限の設定を読み取れません。確認済みのバックアップから、店舗の設定を復元してください。"
+
+msgid "This change would alter the cash-on-delivery fee on the saved order. Use the original method or contact the shop."
+msgstr "この変更をすると、確定済みのご注文の代引手数料が変わります。元のお支払い方法をお使いいただくか、当店にお問い合わせください。"
+
+msgid "Local backup and debug files"
+msgstr "バックアップとデバッグ用のファイル"
+
+msgid "Conventional store administrator login"
+msgstr "店舗の管理者によく使われるログイン名"
+
+msgid "Dashboard file editor permissions"
+msgstr "管理画面のファイル編集権限"
+
+msgid "Shop plugin update preferences"
+msgstr "店舗用プラグインの自動更新の設定"
+
+msgid "A local shop directory could not be inspected"
+msgstr "店舗のフォルダーの一部を確認できませんでした"
+
+msgid "Ask the host to check access rules for configuration copies and debug logs."
+msgstr "設定ファイルのコピーとデバッグログへのアクセス制限を、サーバー会社に確認してください。"
+
+msgid "A common backup or log filename is present"
+msgstr "バックアップやログによく使われる名前のファイルがあります"
+
+msgid "Review copies of configuration, database backups and debug logs in the WordPress and content directories. Only local file metadata was checked. The web server’s access rules need separate verification."
+msgstr "WordPress 本体とコンテンツのフォルダーにある、設定ファイルのコピー、データベースのバックアップ、デバッグログを確認してください。確認したのは、サーバー内のファイルの情報だけです。Web サーバーのアクセス制限は別に確認してください。"
+
+msgid "WordPress debug logging is configured"
+msgstr "WordPress のデバッグログの記録が有効です"
+
+msgid "Check who can read the configured log destination. The log contents and public URL are not inspected."
+msgstr "設定されたログの保存先を、誰が読めるか確認してください。ログの中身と公開 URL は調べていません。"
+
+msgid "No files matched the local backup and log checklist"
+msgstr "確認対象の名前に一致するバックアップやログのファイルはありませんでした"
+
+msgid "Checks common filenames in the WordPress and content directories. Other names, upload folders and public visibility need separate verification."
+msgstr "WordPress 本体とコンテンツのフォルダーで、よく使われるファイル名を確認しました。ほかの名前のファイル、アップロード用フォルダー、公開されているかどうかは、別に確認してください。"
+
+msgid "The administrator login check could not be completed"
+msgstr "管理者のログイン名を確認できませんでした"
+
+msgid "Check database availability and reopen Site Health."
+msgstr "データベースの接続を確認し、サイトヘルスを開き直してください。"
+
+msgid "The conventional admin login can manage this shop"
+msgstr "ログイン名「admin」でこの店舗を管理できます"
+
+msgid "The conventional admin login has no shop management access"
+msgstr "ログイン名「admin」には店舗の管理権限がありません"
+
+msgid "Checks the login “admin” for site or store management privileges. Review sign-in protection for privileged accounts with your authentication provider."
+msgstr "ログイン名「admin」に、サイトや店舗の管理権限があるかを確認しました。管理権限を持つアカウントのログイン保護は、お使いの認証サービスで確認してください。"
+
+msgid "This account can edit plugin or theme files from the dashboard"
+msgstr "このアカウントは、管理画面からプラグインやテーマのファイルを編集できます"
+
+msgid "Dashboard file editors are restricted for this account"
+msgstr "このアカウントでは管理画面からのファイル編集が制限されています"
+
+msgid "Uses the permissions WordPress currently grants to the signed-in account. Review file editing for other administrators separately."
+msgstr "現在ログインしているアカウントに WordPress が与えている権限で確認しました。ほかの管理者のファイル編集の権限は、別に確認してください。"
+
+msgid "WordPress plugin auto-updates are disabled"
+msgstr "WordPress のプラグイン自動更新が無効です"
+
+msgid "Confirm who installs updates for the shop components, including any schedule managed by the host."
+msgstr "店舗で使うプラグインを誰が更新するか、サーバー会社による更新の予定も含めて確認してください。"
+
+msgid "Shop update preferences could not be read"
+msgstr "店舗の自動更新の設定を読み取れません"
+
+msgid "Review the selected items on the WordPress Plugins screen."
+msgstr "WordPress の「プラグイン」画面で、自動更新の選択内容を確認してください。"
+
+msgid "%1$d of %2$d active shop plugins are selected for automatic updates"
+msgstr "有効な店舗用プラグイン%2$d件のうち、%1$d件で自動更新が選ばれています"
+
+msgid "Checks the saved selection for active WooCommerce, Welcart, this plugin and its postcode dictionary. Host schedules, per-update overrides and successful installation are separate checks."
+msgstr "有効な WooCommerce、Welcart、本プラグイン、郵便番号辞書について、保存された自動更新の選択を確認しました。サーバー会社による更新の予定、更新ごとの個別の設定、実際に更新できたかどうかは、別に確認してください。"
+
+msgid "The order could not be confirmed. Please check your order before retrying."
+msgstr "ご注文を確認できませんでした。もう一度お手続きいただく前に、ご注文の状況をご確認ください。"
+
+msgid "Other fees approved for use with cash on delivery"
+msgstr "代金引換と一緒に使えることを確認したほかの手数料"
+
+msgid "Fill this in only when another plugin adds a fee, such as gift wrapping. Find the fee ID in the guide of the plugin that adds the fee, and enter one per line. If you are not sure, leave it blank. While it is blank, orders that carry another fee cannot use cash on delivery."
+msgstr "包装料など、ほかのプラグインが手数料を加える場合だけ入力します。手数料 ID は、その手数料を加えるプラグインの説明で確認し、1行に1つずつ入力してください。わからない場合は空欄のままにしてください。空欄の場合、ほかの手数料が付いた注文では代金引換を使えません。"
+
+msgid "Enter the postal transfer account number in digits. Use hyphens or spaces only between the digits."
+msgstr "振替口座番号は半角数字で入力してください。区切りには、数字の間に半角のハイフンか空白だけを使えます。"
+
+msgid "Enter each fee ID on its own line exactly as WooCommerce creates it from the fee name: lowercase letters, digits, hyphens, underscores and percent-encoded characters. This plugin’s cash-on-delivery fee ID cannot be entered here."
+msgstr "手数料 ID は、WooCommerce が手数料名から作る形のまま、1行に1つずつ入力してください。使える文字は半角の英小文字、数字、ハイフン、アンダースコア、パーセントエンコードされた文字です。本プラグインの代引手数料の ID は、ここには入力できません。"
+
+msgid "Name readings and delivery fields"
+msgstr "ふりがなと配達希望の欄"
+
+msgid "Require a delivery date when available"
+msgstr "配達希望日を選べる場合は必須にする"
+
+msgid "Require a delivery time when available"
+msgstr "配達希望時間帯を選べる場合は必須にする"
+
+msgid "Show the selectable dates in Japanese year, month and day format"
+msgstr "選べる日付を「2026年12月9日 (水)」の形式で表示する"
+
+msgid "Use separate family and given name readings"
+msgstr "ふりがなを姓と名に分ける"
+
+msgid "Family name pronunciation (furigana)"
+msgstr "姓 (ふりがな)"
+
+msgid "Given name pronunciation (furigana)"
+msgstr "名 (ふりがな)"
+
+msgid "Billing address"
+msgstr "請求先住所"
+
+msgid "Shipping address"
+msgstr "お届け先住所"
+
+msgid "Discount already included (before tax, JPY)"
+msgstr "うち値引額 (税抜・円)"
+
+msgid "Company field in the checkout block’s Address Fields settings"
+msgstr "購入手続きブロックの「アドレスフィールド」設定にある会社名の欄"
+
+msgid "Company field in the WooCommerce checkout customizer"
+msgstr "WooCommerce の購入手続きのカスタマイザーにある会社名の欄"
+
+msgid "Two-factor authentication for shop administrators"
+msgstr "店舗管理者の二要素認証"
+
+msgid "Open Login and access restrictions"
+msgstr "「ログインとアクセスの制限」を開く"
+
+msgid "Login and access restrictions could not be verified"
+msgstr "ログインとアクセスの制限を確認できませんでした"
+
+msgid "Check database availability and reopen Login and access restrictions. If the settings remain unreadable, restore them from a verified backup."
+msgstr "データベースの接続を確認し、「ログインとアクセスの制限」を開き直してください。引き続き読み取れない場合は、確認済みのバックアップから設定を復元してください。"
+
+msgid "Limit repeated password sign-in failures"
+msgstr "パスワードでのログイン失敗の繰り返しを制限する"
+
+msgid "Disable XML-RPC sign-in"
+msgstr "XML-RPC でのログインを無効にする"
+
+msgid "Require sign-in for WordPress user REST routes"
+msgstr "REST API でのユーザー情報の取得にログインを必須にする"
+
+msgid "Hide anonymous numeric author queries and use generic sign-in errors"
+msgstr "ログインしていない訪問者が投稿者を番号で調べられないようにし、ログイン失敗時のエラー文を共通にする"
+
+msgid "Paused by site configuration"
+msgstr "サイト設定により一時停止中"
+
+msgid "Paused for this recovery-mode session"
+msgstr "このリカバリーモードのセッションでは一時停止中"
+
+msgid "Selected"
+msgstr "選択済み"
+
+msgid "Not selected"
+msgstr "未選択"
+
+msgid "%1$s — %2$s"
+msgstr "%1$s (%2$s)"
+
+msgid "All five access controls of this plugin are selected"
+msgstr "本プラグインのアクセス制限が5項目すべて選択されています"
+
+msgid "Review the shop’s optional access controls"
+msgstr "店舗のアクセス制限 (任意) を確認してください"
+
+msgid "Choose controls that suit your publishing and store integrations. Your host or another plugin may provide additional protection."
+msgstr "記事の投稿や店舗の連携に合う制限を選んでください。サーバー会社やほかのプラグインが、別の保護を提供している場合もあります。"
+
+msgid "Two-factor authentication for administrator accounts: check it yourself"
+msgstr "管理者アカウントの二要素認証 (ご自身で確認する項目)"
+
+msgid "Check enrollment and enforcement for each shop administrator with your sign-in provider. This plugin has no local record that verifies this for all accounts."
+msgstr "お使いの認証サービスで、店舗の管理者ごとに二要素認証の登録と、ログイン時の必須設定を確認してください。本プラグインには、すべてのアカウントについてこれを確かめられる記録がありません。"
+
+msgid "PHP-related filenames in uploads"
+msgstr "アップロード用フォルダーにある PHP 関連のファイル名"
+
+msgid "The upload directory check is incomplete"
+msgstr "アップロード用フォルダーの確認が完了していません"
+
+msgid "A local directory could not be verified, a symbolic link was skipped, or the scan limit was reached. Ask the host to review the configured upload directory."
+msgstr "確認できないフォルダーがあったか、シンボリックリンクを確認の対象外にしたか、確認できる件数の上限に達しました。設定されたアップロード用フォルダーの確認を、サーバー会社に依頼してください。"
+
+msgid "An upload filename has a PHP-related extension"
+msgstr "アップロード用フォルダーに、PHP 関連の拡張子のファイルがあります"
+
+msgid "Ask the host to review the file’s purpose and whether the server allows PHP execution in uploads. Only filenames and file types were checked."
+msgstr "ファイルの用途と、アップロード用フォルダーで PHP の実行が許可されているかを、サーバー会社に確認してください。確認したのは、ファイル名と種類だけです。"
+
+msgid "No PHP-related filenames were found in the checked upload directory"
+msgstr "確認したアップロード用フォルダーに、PHP 関連の拡張子のファイルはありませんでした"
+
+msgid "Checks local regular filenames ending in .php, .php0–.php9, .phtml or .phar. File contents and the web server’s execution rules need separate verification."
+msgstr "末尾が .php、.php0〜.php9、.phtml、.phar の通常のファイル名を確認します。ファイルの内容と、Web サーバーの実行の設定は、別に確認してください。"
+
+msgid "Purchase tax calendar"
+msgstr "購入時の税率カレンダー"
+
+msgid "Enter valid dates. The return date must follow the start date."
+msgstr "有効な日付を入力してください。元の税率に戻す日は、開始日より後にしてください。"
+
+msgid "Enter a whole percentage between 0 and 100."
+msgstr "税率は0〜100の整数で入力してください。"
+
+msgid "This WooCommerce tax rate already has a period that overlaps these dates. Remove the overlapping period in the list below, or change the dates."
+msgstr "この WooCommerce の税率には、指定した日付と重なる期間がすでにあります。下の一覧で重なる期間を削除するか、日付を変えてください。"
+
+msgid "The tax calendar holds up to 200 periods."
+msgstr "税率カレンダーには200期間まで登録できます。"
+
+msgid "The selected WooCommerce rate or its locations changed. Review the current row."
+msgstr "選んだ WooCommerce の税率か、その対象地域が変わりました。現在の行を確認してください。"
+
+msgid "Reload the calendar and review the current values before saving."
+msgstr "カレンダーを再読み込みし、現在の値を確認してから保存してください。"
+
+msgid "Enter a rate confirmed by your store. New purchases use it from midnight in Japan. The original WooCommerce row and existing payments are preserved."
+msgstr "店舗で確認した税率を入力してください。新しい購入には、日本時間の午前0時から使います。WooCommerce の元の税率の行と、支払い済みの金額はそのまま残ります。"
+
+msgid "Purchase tax calendar saved."
+msgstr "購入時の税率カレンダーを保存しました。"
+
+msgid "Show tax rates"
+msgstr "税率を表示"
+
+msgid "Registered periods"
+msgstr "登録した適用期間"
+
+msgid "No purchase tax periods are registered."
+msgstr "購入時の税率の期間はまだ登録されていません。"
+
+msgid "No end date"
+msgstr "終了日なし"
+
+msgid "Suspended because the WooCommerce row changed."
+msgstr "WooCommerce の税率行が変更されたため、適用を停止しています。"
+
+msgid "Remove period"
+msgstr "この期間を削除"
+
+msgid "Add a WooCommerce tax rate to this class before registering a period."
+msgstr "期間を登録する前に、WooCommerce でこの税金クラスに税率を追加してください。"
+
+msgid "WooCommerce tax rate"
+msgstr "WooCommerce の税率"
+
+msgid "Purchase rate (%)"
+msgstr "購入時の税率 (%)"
+
+msgid "First day in Japan"
+msgstr "適用を始める日 (日本時間)"
+
+msgid "First day back at the original rate (optional)"
+msgstr "元の税率に戻す日 (任意)"
+
+msgid "The delivery falls outside the purchase tax period. Review the delivery date and the difference from the paid amount before issuing."
+msgstr "引渡日が購入時の税率の適用期間外です。帳票を発行する前に、引渡日と支払い済みの金額との差額を確認してください。"
+
+#. Description of the plugin.
+msgid "Record Japanese consumption tax per order, issue qualified invoices and other order documents, and preview WooCommerce price changes for a tax rate change."
+msgstr "注文ごとに日本の消費税を記録し、適格請求書などの注文の帳票を発行できます。税率の変更に合わせた WooCommerce の価格変更も、事前にプレビューできます。"
+
+#: src/Japan/Payments/PaymentPage.php
+msgid "Permission denied."
+msgstr "権限がありません。"
+
+#: tystudio-japanese-tax-and-store-records.php
+msgid "We store order tax records, delivery and payment details, and copies of issued documents in our store database. Copies can include the recipient name and order items. These records remain in the database after the plugin is removed."
+msgstr "当店は、注文ごとの税額、商品の引渡しと入金の記録、発行した請求書・領収書などの控えを、当サイトのデータベースに保存します。控えには、宛名や注文明細が含まれることがあります。これらの記録は、記録に使うプラグインを削除した後もデータベースに残ります。"
+
+#: tystudio-japanese-tax-and-store-records.php
+msgid "If we enable limits on failed sign-ins, the store uses a keyed hash of the connection IP address and account identifier to count attempts locally. The limit lasts 15 minutes."
+msgstr "当店がログイン失敗の回数制限を有効にしている場合は、接続元の IP アドレスとアカウントの識別子から、元に戻せない形の値 (鍵付きハッシュ) を作り、当サイト内だけで失敗回数を数えます。制限は15分間です。"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Country code"
+msgstr "国コード"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "State code"
+msgstr "都道府県/州コード"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Postcode / ZIP"
+msgstr "郵便番号"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "City"
+msgstr "市区町村"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Rate %"
+msgstr "率 %"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Tax name"
+msgstr "税率名称"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Compound"
+msgstr "複合"
+
+#: src/Install/Handoff.php
+msgid "Two copies of this plugin are active, and the former copy (folder ty-tax-jp) is the one running. On the Plugins screen, deactivate the row marked as the former copy. TYStudio Japanese Tax and Store Records then continues with the same store records and settings."
+msgstr "TY 消費税ナビが2つ有効になっていて、旧版 (フォルダー名 ty-tax-jp) が動いています。「プラグイン」画面で「旧版」と表示された行を無効化してください。その後は新しい TY 消費税ナビが同じ店舗の記録と設定で動きます。"
+
+#: src/Install/Handoff.php
+msgid "This is the former copy (folder ty-tax-jp). Deactivate this copy."
+msgstr "これが旧版 (フォルダー名 ty-tax-jp) です。この行の「無効化」を押してください。"
+
+#: blocks/price/block.json
+msgctxt "block title"
+msgid "Tax-inclusive price"
+msgstr "税込価格"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Priority"
+msgstr "優先順位"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Shipping"
+msgstr "配送"
+
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "tax rate column"
+msgid "Tax class"
+msgstr "税金クラス"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Country code"
+msgstr "国コード"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "State code"
+msgstr "都道府県/州コード"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Postcode / ZIP"
+msgstr "郵便番号"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "City"
+msgstr "市区町村"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Rate %"
+msgstr "率 %"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Tax name"
+msgstr "税率名称"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Priority"
+msgstr "優先順位"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Compound"
+msgstr "複合"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Shipping"
+msgstr "配送"
+
+#. translators: Use the label WooCommerce shows for this tax rate column in your language.
+#: src/Admin/TaxRateCsvPage.php
+msgctxt "column of a tax rate CSV exported by WooCommerce"
+msgid "Tax class"
+msgstr "税区分"
+
+#. translators: %s: date of the transaction of this line, such as a delivery date.
+msgid "Transaction date: %s"
+msgstr "取引年月日: %s"
+
+msgctxt "document column"
+msgid "Tax rate"
+msgstr "税率"
+
+msgid "Original order: refunded in full"
+msgstr "元の注文: 全額返金済み"
+
+msgid "Original order: partially refunded"
+msgstr "元の注文: 一部返金済み"
+
+#. translators: %d: version number of the reissued copy, 2 or more.
+msgid "Reissue (version %d)"
+msgstr "再発行 (第%d版)"
+
+msgid "Amount received (including tax)"
+msgstr "領収金額 (税込)"
+
+msgid "We have received the amount above."
+msgstr "上記の金額を領収いたしました。"
+
+msgid "Add the honorific: sama for a person or onchu for an organization."
+msgstr "敬称 (様・御中) を付けて入力してください。"
+
+msgid "Used only for a gift delivery note. It starts with the shipping name of this order."
+msgstr "ギフト納品書だけに使います。最初は、この注文の配送先の名前が入っています。"
+
+msgid "Used only for a gift delivery note. This order has no shipping address, so it starts with the billing name."
+msgstr "ギフト納品書だけに使います。この注文には配送先の住所がないため、最初は請求先の名前が入っています。"
+
+msgid "Recipient on a gift delivery note"
+msgstr "ギフト納品書の宛名"
+
+msgid "I checked the transaction date, recipient, issuer and items against this order."
+msgstr "この注文と照らし合わせて、取引年月日、宛名、発行者、品目を確認しました。"
+
+msgid "I checked the transaction date, recipient, issuer and amounts against this order."
+msgstr "この注文と照らし合わせて、取引年月日、宛名、発行者、金額を確認しました。"
+
+#. translators: %d: version number of a saved copy of a document, 1 for the original.
+msgid "Version %d"
+msgstr "第%d版"
+
+msgid "The document was issued."
+msgstr "帳票を発行しました。"
+
+msgid "The document was reissued."
+msgstr "帳票を再発行しました。"
+
+msgid "Document settings saved."
+msgstr "帳票設定を保存しました。"
+
+msgid "Review the reissue"
+msgstr "再発行の確認"
+
+msgid "Reissuing saves a new copy marked “Reissue” with a version number. The original copy stays as it is."
+msgstr "再発行すると、「再発行」と版番号の入った新しい控えを保存します。元の控えはそのまま残ります。"
+
+msgid "Confirm and reissue"
+msgstr "確認して再発行"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+#. translators: %s: document number.
+msgid "Reissue %s"
+msgstr "%s を再発行"
+
+msgid "The tax amounts saved with this order do not match the selected rounding method."
+msgstr "この注文に保存された消費税額は、選んだ端数処理と合いません。"
+
+#. translators: %s: name of a rounding method, such as Round to nearest.
+msgid "They match “%s”. Select that rounding method and preview again."
+msgstr "「%s」で計算すると合います。その端数処理を選んで、もう一度「発行前に確認」を押してください。"
+
+msgid "The totals, tax amounts or refunds saved with this order do not add up to its lines. Check the order total and the refunds on the WooCommerce order screen."
+msgstr "この注文に保存された合計額、消費税額、返金額が、明細の金額と合いません。WooCommerce の注文画面で、注文の合計と返金を確認してください。"
+
+msgid "The tax rates saved with this order do not match the tax rate evidence recorded at purchase or the confirmed rate periods. Check the Purchase tax rate calendar and the Tax evidence for this order box on the order screen."
+msgstr "この注文に保存された税率が、購入時に記録した税率の根拠、または「購入時の税率カレンダー」に登録した期間と合いません。「購入時の税率カレンダー」と、注文画面の「この注文の税率の根拠記録」を確認してください。"
+
+msgid "This order is not in Japanese yen. Documents can be issued only for orders in yen."
+msgstr "この注文の通貨は日本円ではありません。帳票は、日本円の注文にだけ発行できます。"
+
+#. translators: %s: names of order lines.
+msgid "“%s” has no tax category recorded at purchase."
+msgstr "「%s」には、購入時の消費税区分が記録されていません。"
+
+msgid "The tax category of an order line is recorded only at checkout and cannot be added to the order later, so this plugin cannot issue this document for the order. A gift delivery note can still be issued. If you need another document, prepare it another way."
+msgstr "明細の消費税区分は購入手続きのときにだけ記録され、あとから注文に加えることはできません。そのため、本プラグインでは、この注文にこの帳票を発行できません。ギフト納品書は発行できます。ほかの帳票が必要な場合は、別の方法で用意してください。"
+
+msgid "So that future orders record it, set the tax category of the product in Product changes and history."
+msgstr "今後の注文で記録されるように、「商品の一括変更と履歴」で商品の消費税区分を設定してください。"
+
+msgid "Set the tax category in Product changes and history"
+msgstr "「商品の一括変更と履歴」で消費税区分を設定する"
+
+#. translators: 1: names of order lines, 2: number of further lines.
+msgid "%1$s and %2$d more"
+msgstr "%1$s ほか%2$d件"
+
+#. translators: %s: names of the tax lines of the order.
+msgid "The tax line “%s” of this order does not have exactly one saved tax rate percentage, so this plugin cannot issue a document for the order. If you need one, prepare it another way."
+msgstr "この注文の税の明細「%s」には、保存された税率がないか、複数あります。そのため、本プラグインでは、この注文に帳票を発行できません。必要な場合は、別の方法で用意してください。"
+
+#. translators: %s: names of order lines.
+msgid "“%s” has more than one tax rate, or a tax rate that is not among the tax lines of this order, so this plugin cannot issue a document for the order. If you need one, prepare it another way. For future orders, check that only one tax rate in the WooCommerce tax settings applies to each tax class."
+msgstr "「%s」には、税率が複数あるか、この注文の税の明細にない税率が付いています。そのため、本プラグインでは、この注文に帳票を発行できません。必要な場合は、別の方法で用意してください。今後の注文のために、「WooCommerce → 設定 → 税」で、1つの税金クラスに当てはまる税率が1つだけになっているか確認してください。"
+
+#. translators: %s: names of order lines.
+msgid "“%s” was recorded at purchase with a tax category without consumption tax, such as exempt or nontaxable, but WooCommerce charged tax on it. Because the records disagree, this plugin cannot issue a document for the order. If you need one, prepare it another way. For future orders, make the product’s tax category agree with its Tax status and Tax class on the WooCommerce product screen."
+msgstr "「%s」は、購入時に消費税のかからない消費税区分 (免税・非課税など) で記録されましたが、WooCommerce は消費税をかけています。記録が食い違っているため、本プラグインでは、この注文に帳票を発行できません。必要な場合は、別の方法で用意してください。今後の注文のために、商品の消費税区分と、WooCommerce の商品画面の「課税ステータス」「税区分」をそろえてください。"
+
+#. translators: %s: names of order lines.
+msgid "“%s” was recorded at purchase with a taxable tax category, but WooCommerce saved no tax for it. Because the records disagree, this plugin cannot issue a document for the order. If you need one, prepare it another way. For future orders, check that taxes are enabled in WooCommerce and check the Tax status and Tax class on the WooCommerce product screen."
+msgstr "「%s」は、購入時に消費税のかかる消費税区分で記録されましたが、WooCommerce は消費税を保存していません。記録が食い違っているため、本プラグインでは、この注文に帳票を発行できません。必要な場合は、別の方法で用意してください。今後の注文のために、WooCommerce で税金が有効になっているかと、WooCommerce の商品画面の「課税ステータス」「税区分」を確認してください。"
+
+msgid "This order has no line with consumption tax, so a qualified invoice or a qualified credit note cannot be issued. Select another document type, such as a receipt or a delivery note."
+msgstr "この注文には消費税のかかる明細がないため、適格請求書と適格返還請求書は発行できません。領収書や納品書など、ほかの帳票を選んでください。"
+
+msgid "The order e-mail was sent without the tax breakdown by rate, because a line has no tax category recorded at purchase."
+msgstr "消費税区分の記録がない明細があるため、注文メールには税率ごとの内訳を載せませんでした。"
+
+msgid "Tax breakdown by rate"
+msgstr "税率ごとの内訳"
+
+#. translators: 1: tax category, such as Exempt, 2: amount in yen.
+msgid "%1$s items: %2$s"
+msgstr "「%1$s」の明細: %2$s"
+
+#. translators: 1: tax rate, such as 8%, 2: amount before tax in yen, 3: consumption tax in yen.
+msgid "Items at %1$s: %2$s before tax, tax %3$s"
+msgstr "%1$s 対象: 税抜 %2$s・消費税 %3$s"
+
+msgctxt "WooCommerce tax class"
+msgid "Standard"
+msgstr "標準"
+
+msgid "Tax category (no consumption tax)"
+msgstr "消費税区分 (消費税なし)"
+
+msgid "WooCommerce tax classes"
+msgstr "WooCommerce の税金クラス"
+
+#. translators: %s: postal transfer account number.
+msgid "Postal transfer account: %s"
+msgstr "郵便振替口座: %s"
+
+#. translators: %s: name of the holder of the postal transfer account.
+msgid "Subscriber name: %s"
+msgstr "加入者名: %s"
+
+#. translators: %s: bank name, branch name, account type and account number.
+msgid "Transfer to: %s"
+msgstr "お振込先: %s"
+
+#. translators: %s: name of the holder of the bank account.
+msgid "Account holder: %s"
+msgstr "口座名義: %s"
+
+#. translators: %s: the order total, such as 8,280 yen.
+msgid "Amount to pay: %s"
+msgstr "お支払い金額: %s"
+
+#. translators: %s: name of a payment method on the payment settings screen.
+msgid "This cannot be left blank while “%s” is turned on."
+msgstr "「%s」を有効にしている間は、空欄にできません。"
+
+msgid "Enter up to 160 characters without < or >. A percent sign (%) cannot be directly followed by two characters from 0-9 and A-F, such as EC."
+msgstr "「<」「>」を使わずに、160文字以内で入力してください。「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。"
+
+msgid "Select the WooCommerce bank account."
+msgstr "WooCommerce に登録した振込口座を選んでください。"
+
+msgid "Select the account type."
+msgstr "口座種別を選んでください。"
+
+msgid "Enter a whole number of yen with up to 14 digits. Enter 0 to always charge the fee."
+msgstr "14桁以内の整数 (円) で入力してください。代引手数料を常にかける場合は、0を入力します。"
+
+msgid "Reload this screen and check this setting again."
+msgstr "画面を再読み込みして、この設定をもう一度確認してください。"
+
+msgid "Payment settings saved."
+msgstr "支払いの設定を保存しました。"
+
+msgid "The settings were changed on another screen while you were editing, so nothing was saved. The current settings are shown. Enter your changes again and save."
+msgstr "編集している間に、ほかの画面で設定が変更されたため、保存していません。現在の設定を表示しています。変更内容をもう一度入力して保存してください。"
+
+msgid "The settings were not saved. Check the messages next to the fields."
+msgstr "設定は保存されていません。各項目に表示したメッセージを確認してください。"
+
+msgid "Choose a tax category when no consumption tax is charged on the fee. If you choose a WooCommerce tax class, WooCommerce calculates the tax on the fee with the rates of that class."
+msgstr "手数料に消費税がかからない場合は、消費税区分を選びます。WooCommerce の税金クラスを選ぶと、WooCommerce がその税金クラスの税率で手数料の消費税を計算します。"
+
+#. translators: A date printed on documents. 1: year, 2: month, 3: day of the month, each as a number.
+msgctxt "document date"
+msgid "%1$s-%2$s-%3$s"
+msgstr "%1$s年%2$s月%3$s日"
+
+#. translators: A delivery date option. 2: month, 3: day of the month, each as a number, 4: abbreviated weekday.
+msgctxt "delivery date option"
+msgid "%4$s %2$s/%3$s"
+msgstr "%2$s月%3$s日 (%4$s)"
+
+#. translators: A delivery date option when the list reaches another year. 1: year, 2: month, 3: day of the month, each as a number, 4: abbreviated weekday.
+msgctxt "delivery date option with year"
+msgid "%4$s %1$s/%2$s/%3$s"
+msgstr "%1$s年%2$s月%3$s日 (%4$s)"
+
+#. translators: 1: WooCommerce tax rate name, 2: its percentage, 3: country and state where it applies, 4: tax class name.
+msgid "%1$s %2$s%% (%3$s, %4$s)"
+msgstr "%1$s %2$s%% (%3$s・%4$s)"
+
+#. translators: 1: WooCommerce tax rate name, 2: its WooCommerce percentage, 3: purchase percentage, 4: dates of the period.
+msgid "%1$s %2$s%% → %3$d%%, %4$s"
+msgstr "%1$s %2$s%% → %3$d%% (%4$s)"
+
+#. translators: 1: purchase percentage, 2: dates of the period.
+msgid "Deleted WooCommerce tax rate → %1$d%% (%2$s)"
+msgstr "削除された WooCommerce の税率 → %1$d%% (%2$s)"
+
+#. translators: 1: first day of the period, 2: last day of the period, both in the site's date format.
+msgid "%1$s to %2$s"
+msgstr "%1$s 〜 %2$s"
+
+#. translators: %s: first day of the period in the site's date format.
+msgid "from %s"
+msgstr "%s 〜"
+
+msgid "All countries"
+msgstr "すべての国"
+
+msgid "Unnamed tax rate"
+msgstr "名前のない税率"
+
+msgid "Register a period"
+msgstr "期間を登録"
+
+msgid "Review changes"
+msgstr "変更内容を確認"
+
+msgid "Purchase rate"
+msgstr "購入時の税率"
+
+msgid "First day back at the original rate"
+msgstr "元の税率に戻す日"
+
+msgid "Return to the calendar"
+msgstr "カレンダーに戻る"
+
+msgid "Confirm and remove"
+msgstr "確認して削除"
+
+msgid "Registering this period changes the tax charged to customers at checkout."
+msgstr "この期間を登録すると、購入手続きでお客様から受け取る税額が変わります。"
+
+msgid "The rates in the bundled law pack are at the bill stage and have not been enacted. Register this period only after your store has confirmed the rate."
+msgstr "同梱の法令パックの税率は法案段階で、成立していません。税率が確定したことを店舗で確認してから登録してください。"
+
+msgid "Removing this period changes the tax charged to customers at checkout on those dates back to the WooCommerce rate."
+msgstr "この期間を削除すると、その日付の購入手続きでお客様から受け取る税額が、WooCommerce の税率による金額に戻ります。"
+
+msgid "The period was removed from the purchase tax calendar."
+msgstr "購入時の税率カレンダーから期間を削除しました。"
+
+msgid "Check the settings below and choose Preview settings again. Nothing has been saved yet."
+msgstr "下の設定を確認して、もう一度「変更内容を確認」を選んでください。まだ何も保存していません。"
+
+msgid "Some settings could not be accepted. Correct the fields below. Nothing has been saved yet."
+msgstr "受け付けられない設定があります。下の欄を直してください。まだ何も保存していません。"
+
+msgid "This page has expired. Enter the settings again and choose Preview settings."
+msgstr "この画面の有効期限が切れました。設定をもう一度入力して、「変更内容を確認」を選んでください。"
+
+msgid "Enter the days before the first delivery date as a whole number from 0 to 366."
+msgstr "最初の配達日までの日数は、0〜366の整数で入力してください。"
+
+msgid "Enter the days offered as a whole number from 1 to 366, or leave the field blank for no limit."
+msgstr "選べる日数は、1〜366の整数で入力してください。制限しない場合は空欄にしてください。"
+
+msgid "Enter the order cutoff as a time, for example 17:00."
+msgstr "注文の締切を時刻で入力してください (例: 17:00)。"
+
+msgid "Leave at least one weekday open for delivery."
+msgstr "配達できる曜日を1つ以上残してください。"
+
+msgid "First-time setup is complete."
+msgstr "初回設定が終わりました。"
+
+#. translators: 1: link to the Product changes and history screen, 2: link to the Order documents screen.
+msgid "First-time setup is complete. Next, set the tax category of your products on %1$s and enter your registration number on %2$s."
+msgstr "初回設定が終わりました。次に、「%1$s」で商品の消費税区分を設定し、「%2$s」で登録番号を入力してください。"
+
+msgid "In the first-time setup, choose your business type and update notices."
+msgstr "初回設定で、業種と更新通知を設定してください。"
+
+msgid "Set it on Product changes and history"
+msgstr "「商品の一括変更と履歴」で設定する"
+
+#. translators: %s: shop name.
+msgid "%s is reviewing its menu prices."
+msgstr "%s では、メニューの価格を見直しています。"
+
+#. translators: %s: shop name.
+msgid "%s is reviewing the prices of its mail-order products."
+msgstr "%s では、通信販売の商品の価格を見直しています。"
+
+#. translators: %s: shop name.
+msgid "%s is reviewing its subscription prices."
+msgstr "%s では、定期購入の価格を見直しています。"
+
+#. translators: %s: shop name.
+msgid "%s is reviewing its service fees."
+msgstr "%s では、サービスの料金を見直しています。"
+
+#. translators: %s: shop name.
+msgid "%s is reviewing the prices of its products."
+msgstr "%s では、商品の価格を見直しています。"
+
+msgid "Effective date: [date]"
+msgstr "適用日: [日付]"
+
+msgid "Affected menu items and displayed prices: [details]"
+msgstr "対象のメニューと表示価格: [内容]"
+
+msgid "Affected products and displayed prices: [details]"
+msgstr "対象の商品と表示価格: [内容]"
+
+msgid "Affected services and fees: [details]"
+msgstr "対象のサービスと料金: [内容]"
+
+msgid "If you have any questions, please contact [contact]."
+msgstr "ご不明な点は、[連絡先] までお問い合わせください。"
+
+msgid "Q. Which menu items will change in price?"
+msgstr "Q. 価格が変わるメニューはどれですか ?"
+
+msgid "Q. Which products will change in price?"
+msgstr "Q. 価格が変わる商品はどれですか ?"
+
+msgid "Q. Which subscriptions will change in price?"
+msgstr "Q. 価格が変わる定期購入はどれですか ?"
+
+msgid "Q. Which service fees will change?"
+msgstr "Q. 料金が変わるサービスはどれですか ?"
+
+msgid "A. [Describe what is affected and when the change applies.]"
+msgstr "A. [対象と適用時期を記載]"
+
+msgid "Q. Where can I check the total amount to pay?"
+msgstr "Q. 支払総額はどこで確認できますか ?"
+
+msgid "A. [Describe where customers can check it before buying.]"
+msgstr "A. [購入前に確認できる場所を記載]"
+
+msgid "Change the tax category, transaction type or regular price of many products at once. You can check the changes before they are made, and restore each job later."
+msgstr "商品の消費税区分・取引の種類・標準価格をまとめて変更します。変更前に内容を確認でき、あとから作業ごとに元に戻せます。"
+
+msgid "Queued jobs run automatically within a few minutes, or at their scheduled time. On a site with few visits, a job can start later."
+msgstr "実行待ちの作業は、数分以内、または予約した日時に自動で実行します。アクセスの少ないサイトでは、開始が遅れることがあります。"
+
+#. translators: %s: date and time in Japan time.
+msgid "Starts %s (Japan time)"
+msgstr "%s (日本時間) に開始予定"
+
+#. translators: %s: tax category set by the job.
+msgid "Tax category: %s"
+msgstr "消費税区分: %s"
+
+#. translators: %s: transaction type set by the job.
+msgid "Transaction type: %s"
+msgstr "取引の種類: %s"
+
+#. translators: %s: the changed field, for example "Regular price".
+msgid "Restore (%s)"
+msgstr "復元 (%s)"
+
+msgid "Product change"
+msgstr "商品の変更"
+
+msgid "Product category"
+msgstr "商品カテゴリー"
+
+msgid "Product tag"
+msgstr "商品タグ"
+
+msgid "Enter an automatic restore time that is in the future and after the scheduled run time."
+msgstr "「自動で復元する日時」は、今より後で、「実行する日時」よりも後の日時にしてください。"
+
+msgid "Enter product or variation IDs as whole numbers from 1, separated by commas or spaces."
+msgstr "商品・バリエーションの ID は、1以上の整数をカンマか空白で区切って入力してください。"
+
+msgid "Enter product or variation IDs, or choose a catalog filter."
+msgstr "商品・バリエーションの ID を入力するか、商品の絞り込み条件を選んでください。"
+
+msgid "Enter the regular price range in whole yen, with the minimum not above the maximum."
+msgstr "標準価格の範囲は円単位の整数で入力し、下限を上限以下にしてください。"
+
+msgid "Enter the new regular price as a whole number of yen, for example 1980."
+msgstr "新しい標準価格を、円単位の整数で入力してください (例: 1980)。"
+
+msgid "Enter the yen to add or subtract as a whole number, for example 100 or -100."
+msgstr "増やす・減らす金額を、円単位の整数で入力してください (例: 100、-100)。"
+
+msgid "Enter the percentage as a number, for example -10 for a 10 percent discount."
+msgstr "割合を数値で入力してください (例: 10% 引きなら -10)。"
+
+msgid "Check the formula, for example round(price * 0.9)."
+msgstr "計算式を確認してください (例: round(price * 0.9))。"
+
+msgid "To compare, save a taxable tax category and the transaction type \"Ordinary sale\" for this product on Product changes and history."
+msgstr "比較するには、「商品の一括変更と履歴」で、この商品に課税の消費税区分 (標準税率など) と取引の種類「通常の販売」を保存してください。"
+
+msgid "Open this product on the bulk change screen"
+msgstr "この商品を一括変更の画面で開く"
+
+msgid "Order changed after recording"
+msgstr "記録後の注文の変更"
+
+msgid "Line removed after recording"
+msgstr "記録後に削除された明細"
+
+msgid "No tax evidence"
+msgstr "根拠記録なし"
+
+msgid "No tax category recorded"
+msgstr "消費税区分の記録なし"
+
+msgid "Tax without a saved rate"
+msgstr "税率が不明な税額"
+
+msgid "Same tax rate repeated"
+msgstr "同じ税率の重複"
+
+msgid "Subscription dates missing"
+msgstr "定期購入の日付なし"
+
+msgid "Mail-order dates missing"
+msgstr "通信販売の日付なし"
+
+msgid "Possible alcohol at the reduced rate"
+msgstr "酒類が軽減税率になっている可能性"
+
+msgid "Delayed job"
+msgstr "遅れている作業"
+
+msgid "Duplicate tax rate settings"
+msgstr "重複した税率設定"
+
+msgid "Evidence recorded later"
+msgstr "あとから記録した根拠"
+
+msgid "Prices shown without tax"
+msgstr "税抜価格の表示"
+
+msgid "Tax rate filter of another plugin"
+msgstr "ほかのプラグインの税率変更"
+
+msgid "Other finding"
+msgstr "その他の指摘"
+
+msgid "Set the tax category of this product"
+msgstr "この商品の消費税区分を設定する"
+
+msgid "The audit is running. Reload this screen after a while."
+msgstr "監査を実行しています。しばらくしてから、この画面を再読み込みしてください。"
+
+msgid "The end date must be the same as or later than the start date."
+msgstr "終了日は、開始日と同じか、それより後の日付にしてください。"
+
+msgid "Audit orders by their creation date in Japan."
+msgstr "注文の作成日 (日本時間) で期間を指定して監査します。"
+
+msgid "When WooCommerce is active, orders from the previous week (Monday to Sunday) are audited automatically once a week."
+msgstr "WooCommerce が有効な場合は、毎週1回、前週 (月曜日〜日曜日) の注文を自動で監査します。"
+
+msgid "Tax rate and price status"
+msgstr "税率と価格の状況"
+
+msgid "This plugin records the consumption tax of each order and issues documents."
+msgstr "注文ごとに消費税の記録を残し、帳票を発行します。"
+
+msgid "To prepare for rate changes, you can estimate prices."
+msgstr "税率の変更に備えて、価格を試算できます。"
+
+msgid "These are the amounts and tax rates saved by WooCommerce. This plugin has no legal rate determination or Q&A reference for these observations."
+msgstr "WooCommerce が保存した税額と税率を表示しています。これらの記録について、本プラグインは適用税率を判定しておらず、根拠資料の問番号もありません。"
+
+#. translators: 1: tax rate, for example "8% (Consumption tax)", 2: tax of the line after discounts.
+msgid "%1$s: tax %2$s"
+msgstr "%1$s: 税額 %2$s"
+
+#. translators: %s: order line item ID.
+msgid "Line #%s"
+msgstr "明細 #%s"
+
+#. translators: %s: positive adjustment amount, for example "1,000 yen".
+msgid "Additional charge: %s"
+msgstr "追加請求: %s"
+
+#. translators: %s: positive adjustment amount, for example "1,000 yen".
+msgid "Refund: %s"
+msgstr "返金: %s"
+
+msgid "Amount received"
+msgstr "領収額"
+
+msgid "Remaining receipt amount"
+msgstr "未記録の領収額"
+
+msgid "Quantity or amount"
+msgstr "数量または金額"
+
+msgid "Once recorded, an entry cannot be deleted."
+msgstr "記録すると、あとから削除できません。"
+
+msgid "Reason"
+msgstr "理由"
+
+msgid "Tax category set by the shop"
+msgstr "店舗が設定した消費税区分"
+
+msgid "Tax amount"
+msgstr "消費税額等"
+
+msgid "Total including tax"
+msgstr "税込合計"
+
+#. translators: %d: number of selected access controls, from 0 to 4.
+msgid "%d of the five optional access controls of this plugin are selected"
+msgstr "本プラグインの任意のアクセス制限5項目のうち、%d項目を選んでいます"
+
+msgid "Every control is optional. Choose only the ones you need. When you disable XML-RPC sign-in, the WordPress app for smartphones and external services that post through XML-RPC stop working."
+msgstr "どの項目も任意です。必要なものだけ選んでください。XML-RPC のログインを無効にすると、スマートフォンの WordPress アプリや、XML-RPC で投稿する外部サービスが使えなくなります。"
+
+msgid "Visitors and services that are not logged in can no longer read user information through the REST API (/wp-json/wp/v2/users)."
+msgstr "ログインしていない訪問者や外部サービスは、REST API (/wp-json/wp/v2/users) でユーザー情報を取得できなくなります。"
+
+msgid "The plugin and theme file editors are no longer available. Edit files with FTP or the file manager of your host instead."
+msgstr "プラグインとテーマのファイルエディターが使えなくなります。ファイルは、FTP やサーバー会社のファイル管理画面で編集してください。"
+
+msgid "Apps and services that sign in through XML-RPC can no longer post or edit."
+msgstr "XML-RPC でログインするアプリや外部サービスから、投稿や編集ができなくなります。"
+
+msgid "This site no longer receives pingbacks, the notices other sites send when they link to it."
+msgstr "ほかのサイトがこのサイトにリンクしたときの通知 (ピンバック) を受け取らなくなります。"
+
+msgid "After five wrong passwords for an account from the same connection, sign-in from that connection is refused for 15 minutes, even with the correct password. A password reset lifts it."
+msgstr "同じ接続元から同じアカウントのパスワードを5回間違えると、その接続元からは、正しいパスワードでも15分間ログインできなくなります。パスワードを再設定すると解除されます。"
+
+msgid "Visitors who are not logged in get a not-found page for addresses such as ?author=1, and a failed sign-in no longer says whether the user name or the password was wrong."
+msgstr "ログインしていない訪問者が投稿者別のアドレス (例: ?author=1) を開くと、「見つかりません」のページになります。また、ログインに失敗したとき、ユーザー名とパスワードのどちらが違うかを表示しなくなります。"
+
+msgid "Published price history"
+msgstr "掲載価格の変更履歴"
+
+msgid "Sales excluding tax"
+msgstr "税抜売上"
+
+msgid "Sales tax"
+msgstr "売上の税額"
+
+msgid "Refunds excluding tax"
+msgstr "税抜返金"
+
+msgid "Refund tax"
+msgstr "返金の税額"
+
+msgid "Sales balance without an item allocation (including tax)"
+msgstr "明細に配分されていない売上差額 (税込)"
+
+msgid "Refund balance without an item allocation (including tax)"
+msgstr "明細に配分されていない返金差額 (税込)"
+
+msgid "Enter delivery times one per line, up to 24 lines of up to 48 characters each."
+msgstr "配達時間帯は1行に1つずつ、24行まで入力してください (1行48文字まで)。"
+
+msgid "Enter delivery times one per line, up to 24 lines of up to 48 characters each. The characters < and > cannot be used."
+msgstr "配達時間帯は1行に1つずつ、24行まで入力してください (1行48文字まで)。「<」「>」は使えません。"
+
+msgid "Enter delivery times one per line, up to 24 lines of up to 48 characters each. A percent sign (%) cannot be followed directly by two characters from 0-9 and A-F, such as EC."
+msgstr "配達時間帯は1行に1つずつ、24行まで入力してください (1行48文字まで)。「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。"
+
+msgid "The settings of this step are used only with WooCommerce checkout. WooCommerce is not active on this site, so there is nothing to set in this step."
+msgstr "この手順の設定は、WooCommerce の購入手続きだけで使います。このサイトでは WooCommerce が有効になっていないため、この手順で設定する項目はありません。"
+
+msgid "Your Welcart checkout settings are not changed."
+msgstr "Welcart の購入手続きの設定は変わりません。"
+
+msgid "Go to the next step"
+msgstr "次の手順へ進む"
+
+#. translators: %s: link to the WooCommerce setting of the company field, for example "Company field in the WooCommerce checkout customizer".
+msgid "Whether checkout asks for a company name is set in WooCommerce, not here. To change it, open the %s."
+msgstr "購入手続きで会社名を尋ねるかどうかは、この画面ではなく WooCommerce で設定します。変更するときは、%s を開いてください。"
+
+msgid "(Not set)"
+msgstr "(未設定)"
+
+msgid "The tax category and the transaction type are saved one at a time, as separate changes."
+msgstr "消費税区分と取引の種類は、1つずつ別の変更として保存します。"
+
+#. translators: %s: date and time in Japan time when the job started.
+msgid "Started %s (Japan time)"
+msgstr "%s (日本時間) に開始"
+
+#. translators: 1: number of products processed so far, 2: number of products in the job.
+msgid "Processed %1$d of %2$d"
+msgstr "処理済み%1$d件 / 対象%2$d件"
+
+#. translators: A month shown on screens. 1: year, 2: month, each as a number.
+msgctxt "screen month"
+msgid "%1$s-%2$s"
+msgstr "%1$s年%2$s月"
+
+msgid "This period has already ended. It does not change the tax of new purchases, and orders already paid are not changed."
+msgstr "この期間はすでに終わっています。新しい購入の税額は変わらず、支払い済みの注文も変わりません。"
+
+msgid "The first day is today or earlier. The rate applies to new purchases as soon as you save it. Orders already paid are not changed."
+msgstr "適用を始める日が今日以前です。保存するとすぐに、新しい購入にこの税率を使います。支払い済みの注文は変わりません。"
+
+msgid "The purchase rate is the same as the WooCommerce rate. Purchases are taxed at the same rate as now, so nothing changes at checkout."
+msgstr "購入時の税率が WooCommerce の税率と同じです。購入には今と同じ税率がかかるため、購入手続きでは何も変わりません。"
+
+#. translators: 1: order ID, 2: name of the order line, for example a product name.
+msgid "Order #%1$d, %2$s"
+msgstr "注文 #%1$d・%2$s"
+
+#. translators: %s: link to the Deliveries and receipts screen of this order.
+msgid "Record the deliveries of this order on %s."
+msgstr "この注文の引渡しは、「%s」で記録してください。"
+
+msgid "Review the first-time setup"
+msgstr "初回設定を見直す"
+
+#. translators: %s: names of WooCommerce tax classes.
+msgid "Some orders may be saved without tax on shipping, and this plugin then cannot issue documents with amounts for them. A shipping method charges tax, but a tax rate for Japan in the WooCommerce tax class “%s” does not have “Shipping” ticked."
+msgstr "このままだと、送料に消費税が付かない注文ができることがあります。本プラグインでは、その注文に金額を記載する帳票を発行できません。配送方法は課税になっていますが、WooCommerce の税金クラス「%s」にある日本向けの税率で、「配送」にチェックが入っていません。"
+
+msgid "Shipping is taxed with the rates of the tax class chosen in “Shipping tax class”, or with “Shipping tax class based on cart items”, the rates of the tax class of the items. If shipping should be taxed, tick “Shipping” for that rate in WooCommerce → Settings → Tax."
+msgstr "送料には、「送料税クラス」で選んだ税金クラスの税率が使われます。「お買い物カゴ内の商品に応じた送料税クラス」を選んでいる場合は、商品の税金クラスの税率です。送料に消費税をかける場合は、「WooCommerce → 設定 → 税」で、その税率の「配送」にチェックを入れてください。"
+
+msgid "Open the WooCommerce tax settings"
+msgstr "WooCommerce の税の設定を開く"
+
+#. translators: %s: names of shipping charges of the order.
+msgid "WooCommerce saved no tax for the shipping charge “%s”, and nothing else records whether it is taxable, so this plugin cannot issue this document for the order. If you need it, prepare it another way."
+msgstr "送料「%s」には WooCommerce が消費税を保存しておらず、課税かどうかを示す記録もほかにありません。そのため、本プラグインでは、この注文にこの帳票を発行できません。必要な場合は、別の方法で用意してください。"
+
+msgid "For future orders, check these WooCommerce settings in this order:"
+msgstr "今後の注文のために、WooCommerce の次の設定を順に確認してください。"
+
+msgid "In WooCommerce → Settings → Shipping, open the shipping zone and check that the “Tax status” of the shipping method is “Taxable”."
+msgstr "「WooCommerce → 設定 → 配送」で配送地域を開き、配送方法の「課税ステータス」が「課税」になっているか確認してください。"
+
+msgid "In WooCommerce → Settings → Tax, check “Shipping tax class”. With “Shipping tax class based on cart items”, shipping uses the tax rates of the tax class of the items, such as a reduced-rate class for food."
+msgstr "「WooCommerce → 設定 → 税」で「送料税クラス」を確認してください。「お買い物カゴ内の商品に応じた送料税クラス」の場合、送料には商品の税金クラス (食品なら軽減税率の税金クラスなど) の税率が使われます。"
+
+msgid "In the tax rates of that tax class, check that “Shipping” is ticked for the rate that applies to Japan."
+msgstr "その税金クラスの税率で、日本に適用する税率の「配送」にチェックが入っているか確認してください。"
+
+#. translators: %s: names of fees of the order.
+msgid "WooCommerce saved no tax for the fee “%s”, and nothing else records whether it is taxable, so this plugin cannot issue this document for the order. If you need it, prepare it another way. For future orders, check the tax setting of the fee in the plugin that adds it."
+msgstr "手数料「%s」には WooCommerce が消費税を保存しておらず、課税かどうかを示す記録もほかにありません。そのため、本プラグインでは、この注文にこの帳票を発行できません。必要な場合は、別の方法で用意してください。今後の注文のために、手数料を加えるプラグインで、その手数料の課税の設定を確認してください。"
+
+msgid "This records the amounts and tax rates WooCommerce has saved, as they are now. It does not add a tax category, so it does not make documents available for this order."
+msgstr "この操作では、WooCommerce が保存している金額と税率を、今の内容で記録します。消費税区分は追加されないため、この注文の帳票を発行できるようにはなりません。"
+
+msgid "The document settings were changed on another screen while you were editing, so nothing was saved. The current settings are shown. Enter your changes again and save."
+msgstr "編集している間に、ほかの画面で帳票設定が変更されたため、保存していません。現在の設定を表示しています。変更内容をもう一度入力して保存してください。"
+
+#. translators: %s: label of the button that previews a document, Preview before issuing.
+msgid "This order has no refund, so a qualified credit note cannot be issued. Record the refund on the WooCommerce order screen, then select “%s” again."
+msgstr "この注文には返金がないため、適格返還請求書は発行できません。WooCommerce の注文画面で返金を記録してから、もう一度「%s」を押してください。"
+
+#. translators: 1: label of the field that selects the refund, 2: label of the button that previews a document.
+msgid "Select a refund of this order in “%1$s”, then select “%2$s” again."
+msgstr "「%1$s」でこの注文の返金を選んでから、もう一度「%2$s」を押してください。"
+
+#. translators: 1: label of the return date field, 2: label of the button that previews a document.
+msgid "The return date is missing. Enter “%1$s”, then select “%2$s” again."
+msgstr "「%1$s」が入力されていません。入力してから、もう一度「%2$s」を押してください。"
+
+msgid "Total (including tax)"
+msgstr "合計 (税込)"
+
+#. translators: %s: name of a WooCommerce tax class, such as Standard.
+msgid "%s (WooCommerce tax class)"
+msgstr "%s (WooCommerce の税金クラス)"
+
+msgid "Used only for a gift delivery note."
+msgstr "ギフト納品書だけに使います。"
+
+msgid "Enter delivery times one per line, up to 24 lines of up to 48 characters each. The characters < and > cannot be used. A percent sign (%) cannot be followed directly by two characters from 0-9 and A-F, such as EC."
+msgstr "配達時間帯は1行に1つずつ、24行まで入力してください (1行48文字まで)。「<」「>」と、「%」のすぐ後ろに半角の0-9か A-F (大文字・小文字) が2文字続く書き方 (例:「%」に続けて「EC」) は使えません。"

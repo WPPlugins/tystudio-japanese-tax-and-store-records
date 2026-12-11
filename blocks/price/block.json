@@ -1,0 +1,18 @@
+{
+  "apiVersion": 3,
+  "name": "tytj/price",
+  "version": "1.0.0",
+  "title": "Tax-inclusive price",
+  "category": "widgets",
+  "icon": "tag",
+  "textdomain": "tystudio-japanese-tax-and-store-records",
+  "attributes": {
+    "net": { "type": "string", "default": "" },
+    "category": { "type": "string", "default": "" },
+    "mode": { "type": "string", "default": "single" },
+    "rounding": { "type": "string", "default": "floor" },
+    "special": { "type": "boolean", "default": false }
+  },
+  "supports": { "html": false, "customClassName": false },
+  "editorScript": "tytj-price-editor"
+}
